@@ -1,0 +1,65 @@
+{
+  "configuration": "B",
+  "id": 4,
+  "question": "What is the critical value of r (two-sided) for N=10 at the 0.05 level?",
+  "expected": "0.632",
+  "expected_source": "L5 p.8 (Dutch table)",
+  "run": 1,
+  "model": "qwen2.5:3b",
+  "temperature": 0.1,
+  "num_ctx": 4096,
+  "num_predict": 384,
+  "seed": 42,
+  "retriever": "bm25",
+  "top_k": 4,
+  "retrieved": [
+    {
+      "source": "L10 p.13",
+      "text": "20 H0 rejections.. 5% ..\n\n The Bonferroni Correction\n A statistical significance of 0.05 means there is\n a probability 1/20 this result came by chance.\n Thus fishing expeditions which test millions of\n hypotheses must be held to higher standards!\n In testing n hypotheses, one must rise to a\n level of to be considered significant at the\n level of alpha. 2 tests on the board,\n kimball inequality"
+    },
+    {
+      "source": "L5 p.9",
+      "text": "Interpreting Correlation: Significance\nThe statistical significance of a correlation\ndepends upon the sample size as well as r.\nEven small correlations become significant (at the\n0.05 level) with large-enough sample sizes.\n\nThis motivates “big data” multiple parameter\nmodels: each single correlation may explain/predict\nonly small effects, but large numbers of weak but\nindependent correlations may together have strong\npredictive power."
+    },
+    {
+      "source": "L10 p.2",
+      "text": "Study Time vs. Exam Grades\nSurvey result\nfrom classes\nat a high\nschool\n(r=-0.798)\nWhat’s going\non here?"
+    },
+    {
+      "source": "L5 p.22",
+      "text": "Linear Brain in Visualisation\n\nNormalizing Skewed Distributions\nTaking the logarithm of a value before analysis\nis useful for power laws and ratios."
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an exam coach. Answer ONLY from the course material in the CONTEXT below.\nIf the answer is not in the context, reply exactly: \"I can't find this in your material.\" and do not guess.\nDo not use outside knowledge, do not write code, do not call tools.\nKeep the answer short and always cite the source as [deck, page], for example [L5 p.4]."
+    },
+    {
+      "role": "user",
+      "content": "We are studying Steven Skiena's Data Science lecture slides (L5 Correlation, L10 Statistical Significance).\n\nCONTEXT:\n[L10 p.13]\n20 H0 rejections.. 5% ..\n\n The Bonferroni Correction\n A statistical significance of 0.05 means there is\n a probability 1/20 this result came by chance.\n Thus fishing expeditions which test millions of\n hypotheses must be held to higher standards!\n In testing n hypotheses, one must rise to a\n level of to be considered significant at the\n level of alpha. 2 tests on the board,\n kimball inequality\n\n[L5 p.9]\nInterpreting Correlation: Significance\nThe statistical significance of a correlation\ndepends upon the sample size as well as r.\nEven small correlations become significant (at the\n0.05 level) with large-enough sample sizes.\n\nThis motivates “big data” multiple parameter\nmodels: each single correlation may explain/predict\nonly small effects, but large numbers of weak but\nindependent correlations may together have strong\npredictive power.\n\n[L10 p.2]\nStudy Time vs. Exam Grades\nSurvey result\nfrom classes\nat a high\nschool\n(r=-0.798)\nWhat’s going\non here?\n\n[L5 p.22]\nLinear Brain in Visualisation\n\nNormalizing Skewed Distributions\nTaking the logarithm of a value before analysis\nis useful for power laws and ratios.\n\nQUESTION: What is the critical value of r (two-sided) for N=10 at the 0.05 level?"
+    }
+  ],
+  "timestamp_utc": "2026-12-02T23:54:24Z",
+  "review_status": "requires_review",
+  "answer": "I can't find this in your material.",
+  "seconds": 2.243,
+  "ollama_response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-12-02T23:54:26.5059318Z",
+    "message": {
+      "role": "assistant",
+      "content": "I can't find this in your material."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 209502600,
+    "load_duration": 8589700,
+    "prompt_eval_count": 430,
+    "prompt_eval_cached_count": 124,
+    "prompt_eval_duration": 97627000,
+    "eval_count": 10,
+    "eval_duration": 91423000
+  },
+  "auto_check": "dont_know"
+}

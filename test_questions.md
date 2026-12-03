@@ -20,7 +20,7 @@
 **C. Likely to trip up RAG**
 | # | Question | Why |
 |---|---|---|
-| 10 | What does the slide "The Significance of Significance" say? | Two slides share this title (L5 p.10 and L10 p.14). The L5 version says significance depends on sample size as well as r, and the L10 version says tiny differences can look significant at large n. Both say it isn't effect size. A good answer gives both or asks which one. |
+| 10 | What does the slide "The Significance of Significance" say? | Two slides share this title (L5 p.10 and L10 p.14). The L5 version says significance tests whether a relationship is real rather than random chance; the L10 version says tiny differences can look significant at large n. Both say it isn't effect size. A good answer gives both or asks which one. |
 | 11 | Drug A cured 19 of 34 patients and drug B cured 14 of 21. Does the deck say B is better? | The deck only poses the question (L10 p.6). The cure rates are about 56% and 67%. The deck doesn't give a verdict, so a model that claims it does is hallucinating. |
 
 **D. Control**

@@ -1,0 +1,44 @@
+{
+  "configuration": "A",
+  "id": 8,
+  "question": "What does the deck say about the Mann-Whitney U test?",
+  "expected": "I can't find that",
+  "expected_source": "-",
+  "run": 1,
+  "model": "qwen2.5:3b",
+  "temperature": 0.1,
+  "num_ctx": 4096,
+  "num_predict": 384,
+  "seed": 42,
+  "retriever": null,
+  "top_k": 0,
+  "retrieved": [],
+  "messages": [
+    {
+      "role": "user",
+      "content": "We are studying Steven Skiena's Data Science lecture slides (L5 Correlation, L10 Statistical Significance).\n\nWhat does the deck say about the Mann-Whitney U test?"
+    }
+  ],
+  "timestamp_utc": "2026-12-02T23:53:58Z",
+  "review_status": "requires_review",
+  "answer": "In Steven Skiena's Data Science lecture slides (specifically in the L10 Statistical Significance section), the Mann-Whitney U test is likely discussed as a non-parametric test used to determine if there is a statistically significant difference between the distributions of two independent samples. Here are some key points about the Mann-Whitney U test that might be covered in such a lecture:\n\n1. **Definition**: The Mann-Whitney U test is a statistical test used to determine if there is a significant difference between the medians of two independent samples. It is a non-parametric test, meaning it does not assume that the data are normally distributed.\n\n2. **Purpose**: It is particularly useful when the assumptions of the t-test are not met, such as when the data are ordinal or when the data are not normally distributed.\n\n3. **Test Statistic**: The test statistic is the U statistic, which is calculated based on the ranks of the combined data from both samples. The U statistic is used to determine whether the difference between the two groups is significant.\n\n4. **Hypotheses**:\n   - **Null Hypothesis (H0)**: The distributions of the two groups are identical.\n   - **Alternative Hypothesis (H1)**: The distributions of the two groups are not identical.\n\n5. **Calculation**: The U statistic is calculated by ranking all the observations from both samples together and then summing the ranks for each group. The U statistic is then calculated based on these ranks.\n\n6. **P-value**: The p-value is used to determine the significance of the test. A small p-value (typically less than 0.05) indicates that the null hypothesis can be rejected, suggesting that there is a significant difference between the two groups.\n\n7. **Interpretation**: If the p-value is less than the chosen significance level (e",
+  "seconds": 4.195,
+  "ollama_response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-12-02T23:54:02.5367643Z",
+    "message": {
+      "role": "assistant",
+      "content": "In Steven Skiena's Data Science lecture slides (specifically in the L10 Statistical Significance section), the Mann-Whitney U test is likely discussed as a non-parametric test used to determine if there is a statistically significant difference between the distributions of two independent samples. Here are some key points about the Mann-Whitney U test that might be covered in such a lecture:\n\n1. **Definition**: The Mann-Whitney U test is a statistical test used to determine if there is a significant difference between the medians of two independent samples. It is a non-parametric test, meaning it does not assume that the data are normally distributed.\n\n2. **Purpose**: It is particularly useful when the assumptions of the t-test are not met, such as when the data are ordinal or when the data are not normally distributed.\n\n3. **Test Statistic**: The test statistic is the U statistic, which is calculated based on the ranks of the combined data from both samples. The U statistic is used to determine whether the difference between the two groups is significant.\n\n4. **Hypotheses**:\n   - **Null Hypothesis (H0)**: The distributions of the two groups are identical.\n   - **Alternative Hypothesis (H1)**: The distributions of the two groups are not identical.\n\n5. **Calculation**: The U statistic is calculated by ranking all the observations from both samples together and then summing the ranks for each group. The U statistic is then calculated based on these ranks.\n\n6. **P-value**: The p-value is used to determine the significance of the test. A small p-value (typically less than 0.05) indicates that the null hypothesis can be rejected, suggesting that there is a significant difference between the two groups.\n\n7. **Interpretation**: If the p-value is less than the chosen significance level (e"
+    },
+    "done": true,
+    "done_reason": "length",
+    "total_duration": 2159321700,
+    "load_duration": 8676600,
+    "prompt_eval_count": 68,
+    "prompt_eval_cached_count": 54,
+    "prompt_eval_duration": 17205000,
+    "eval_count": 384,
+    "eval_duration": 2122643000
+  },
+  "auto_check": "hallucination?"
+}

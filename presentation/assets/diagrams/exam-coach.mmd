@@ -1,0 +1,8 @@
+flowchart LR
+  S[Student question or attempt] --> W[Open WebUI - API verified, visual UI unchecked]
+  P[Coach system prompt] --> W
+  K[Native Knowledge RAG - distinct from Florian runner] --> W
+  W --> O[Native Ollama local model]
+  O --> F[One question or constructive feedback]
+  M[Optional actual MCP external tool] --> O
+  R[Florian Python runner] --> O

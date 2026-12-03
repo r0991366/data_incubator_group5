@@ -1,0 +1,119 @@
+{
+  "verification": "API only, visual UI unavailable",
+  "embedding": {
+    "status": true,
+    "RAG_EMBEDDING_ENGINE": "ollama",
+    "RAG_EMBEDDING_QUERY_PREFIX": null,
+    "RAG_EMBEDDING_CONTENT_PREFIX": null,
+    "RAG_EMBEDDING_MODEL": "nomic-embed-text",
+    "RAG_EMBEDDING_BATCH_SIZE": 1,
+    "ENABLE_ASYNC_EMBEDDING": true,
+    "RAG_EMBEDDING_CONCURRENT_REQUESTS": 0,
+    "openai_config": {
+      "url": "https://api.openai.com/v1",
+      "key": ""
+    },
+    "ollama_config": {
+      "url": "http://host.docker.internal:11434",
+      "key": ""
+    },
+    "azure_openai_config": {
+      "url": "",
+      "key": "",
+      "version": ""
+    }
+  },
+  "knowledge_id": "63a0a657-16db-4bbc-8aed-94c7a15e89b2",
+  "files": [
+    {
+      "id": "cc5ce26a-b881-4314-ac82-5041d57e0c66",
+      "filename": "L10_Statistical_Significance.txt",
+      "status": "completed"
+    },
+    {
+      "id": "a62121b8-6ced-4963-afeb-9ba01d4ffe26",
+      "filename": "L5_Correlation.txt",
+      "status": "completed"
+    }
+  ],
+  "models": [
+    {
+      "id": "exam-coach-rag",
+      "name": "Exam Coach - RAG"
+    },
+    {
+      "id": "exam-coach-quiz",
+      "name": "Exam Coach - Quiz"
+    }
+  ],
+  "retrieval_smoke": {
+    "distances": [
+      [
+        0.7879102230072021,
+        0.7870998978614807,
+        0.7783951759338379,
+        0.7744778990745544
+      ]
+    ],
+    "documents": [
+      [
+        "CSE 519: Data Science\nSteven Skiena\nStony Brook University\nLecture 5: Correlation\nCorrelation Analysis\nTwo factors are correlated when values of x\nhas some predictive power on the value of y.\nThe correlation coefficient of X and Y measures\nthe degree to which Y is a function of X (and\nvisa versa).\nCorrelation ranges from -1 (anti-correlated) to 1\n(fully correlated) through 0 (uncorrelated).\nFormulas on the board\nThe Pearson Correlation Coefficient\nThe numerator defines the covariance, which\ndetermines the sign but not the scale.\nA point (x,y) makes a positive contribution to r\nwhen both are above or below their means.\nRepresentative Pearson Correlations\n● SAT scores and freshman GPA (r=0.47)\n● SAT scores and economic status (r=0.42)\n● Income and coronary disease (r=-0.717)\n● Smoking and mortality rate (r=0.716)\n● Video games and violent behavior (r=0.19)\nInterpreting Correlations: r2\nThe square of the sample correlation coefficient\nr2 estimates the fraction of the variance in Y",
+        "depends upon the sample size as well as r.\nEven small correlations become significant (at the\n0.05 level) with large-enough sample sizes.\nThis motivates “big data” multiple parameter\nmodels: each single correlation may explain/predict\nonly small effects, but large numbers of weak but\nindependent correlations may together have strong\npredictive power.\nThe Significance of Significance\nSignificance testing measures if there is a “real”\nrelationship, instead of being random chance.\nIt does not measure whether the relationship is\nimportant, typically called “effect size”.\nSpearman Rank Correlation\nCounts the number of disordered pairs, not\nhow well the data fits a line.\nThus better with non-linear relationships and\noutliers.\nComputing Spearman Correlation\nLet rank(x_i) be the rank position of x_i in\nsorted order, from 1 to n. Then:\nwhere d_i = rank(x_i) - rank(y_i).\nIt is the Pearson correlation of the X and Y\nvalue ranks, so it ranges from -1 to 1.\nhttps://tylervigen.com/spurious/correlation/5920_per-capita-",
+        "but the full set can be computed in O(n log n)\nvia the Fast Fourier Transform (FFT).\nGranger Causality Testing\nY “Granger causes” X if there is greater\ncorrelation with a time lag.\nSays nothing about direct vs. indirect causes.\nDid his causality test win Granger the Nobel Prize?\nOn the board\nLogarithms\nThe logarithm is the inverse exponential\nfunction, i.e.\nWe will use them here for reasons different\nthan in algorithms courses:\nSumming logs of probabilities is more\nnumerically stable than multiplying them:\nOn the board\nLogarithms and Ratios\nRatios of two similar quantities (e.g new_price /\nold_price) behave differently when reflecting\nincreases vs. decreases.\n200/100 is 200% above baseline, but 100/200\nis 50% below despite being similar changes!\nTaking the log of the ratios yield equal\ndisplacement: 1.0 and -1.0 (for base-2 logs)\nAlways Plot Logarithms of Ratios!\nOn the board\nLogarithms and Power Laws\nTaking the logarithm of variables with a power\nlaw distribution brings them more in line with",
+        "CSE 591: Data Science\nSteven Skiena\nStony Brook University\nLecture 10: Statistical Significance\nStudy Time vs. Exam Grades\nSurvey result\nfrom classes\nat a high\nschool\n(r=-0.798)\nWhat’s going\non here?\nSimpson’s Paradox\nSimpson's Paradox\nis a statistical\nphenomenon where\nan association\nbetween two\nvariables in a\npopulation emerges,\ndisappears or\nreverses when the\npopulation is divided\ninto subpopulations.\nhttps://www.goodreads.com/book/show/13588394-the-signal-and-the-noise\nTalking to Statisticians\nStatisticians are primarily concerned with\nwhether observations on data are significant.\nData miners are primarily concerned with\nwhether their observations are interesting.\nI have never had a satisfying conversation with\na statistician, but...\nHypothesis testing on the board?\nWhen is an Observation Meaningful?\nComputational analysis readily finds patterns\nand correlations in large data sets.\nBut when is a pattern significant?\nSufficiently strong correlations on large data"
+      ]
+    ],
+    "metadatas": [
+      [
+        {
+          "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d",
+          "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+          "size": 5423,
+          "content_type": "text/plain",
+          "hash": "e50e798af797f04a11d2738bdc05f1a7d72b0a4e6ee0a24cbd21f16dd6f289ee",
+          "file_hash": "29e97f3fd523f7823a9bc76e283961fbf0e8348032dec98125ca74d8f06d2fa3",
+          "start_index": 0,
+          "source": "L5_Correlation.txt",
+          "name": "L5_Correlation.txt",
+          "file_id": "a62121b8-6ced-4963-afeb-9ba01d4ffe26"
+        },
+        {
+          "file_id": "a62121b8-6ced-4963-afeb-9ba01d4ffe26",
+          "name": "L5_Correlation.txt",
+          "size": 5423,
+          "content_type": "text/plain",
+          "file_hash": "29e97f3fd523f7823a9bc76e283961fbf0e8348032dec98125ca74d8f06d2fa3",
+          "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+          "hash": "e50e798af797f04a11d2738bdc05f1a7d72b0a4e6ee0a24cbd21f16dd6f289ee",
+          "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d",
+          "source": "L5_Correlation.txt",
+          "start_index": 0
+        },
+        {
+          "content_type": "text/plain",
+          "size": 5423,
+          "file_id": "a62121b8-6ced-4963-afeb-9ba01d4ffe26",
+          "file_hash": "29e97f3fd523f7823a9bc76e283961fbf0e8348032dec98125ca74d8f06d2fa3",
+          "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d",
+          "start_index": 0,
+          "name": "L5_Correlation.txt",
+          "hash": "e50e798af797f04a11d2738bdc05f1a7d72b0a4e6ee0a24cbd21f16dd6f289ee",
+          "source": "L5_Correlation.txt",
+          "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}"
+        },
+        {
+          "name": "L10_Statistical_Significance.txt",
+          "source": "L10_Statistical_Significance.txt",
+          "size": 8572,
+          "start_index": 0,
+          "hash": "66e6427b4abbef938b8e9e18386aa8b1fb41622ecbf35a801a9732c9808998c9",
+          "content_type": "text/plain",
+          "file_hash": "c37fa5d467b503767cb1fd2c652c72a3c7e54f1ca69a4d8cb048f31e6e2e0040",
+          "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+          "file_id": "cc5ce26a-b881-4314-ac82-5041d57e0c66",
+          "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d"
+        }
+      ]
+    ]
+  }
+}

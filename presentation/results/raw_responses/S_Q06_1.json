@@ -1,0 +1,65 @@
+{
+  "configuration": "S",
+  "id": 6,
+  "question": "What are the standard deviations of the 1-million-permutation experiment for algorithm 1 and algorithm 2?",
+  "expected": "166.1 and 20,932.9 (algorithm 1 is uniform, algorithm 2 isn't)",
+  "expected_source": "L10 p.24",
+  "run": 1,
+  "model": "qwen2.5:3b",
+  "temperature": 0.1,
+  "num_ctx": 4096,
+  "num_predict": 384,
+  "seed": 42,
+  "retriever": "bm25",
+  "top_k": 4,
+  "retrieved": [
+    {
+      "source": "L10 p.24",
+      "text": "Yes, there is a difference\nExperiments constructing 1 million random\npermutations shows that algorithm 1 is uniform,\nbut algorithm 2 is not.\n\nst. dev. 1 = 166.1\nst. dev. 2 = 20,932.9"
+    },
+    {
+      "source": "L10 p.10",
+      "text": "The T-Test\nTwo means differ significantly if:\n● The mean difference is relatively large\n● The standard deviations are small enough\n● The samples are large enough\nWelch’s t-statistic is:\nwhere s^2 is the sample variance.\nSignificance is looked up in a table."
+    },
+    {
+      "source": "L10 p.25",
+      "text": "Why is it Uniform?\nThe first algorithm picks a random choice for\nthe first position, then leaves it alone and\nrecurs. It generates random permutations.\nThe second algorithm gives subsequent\nelements a better chance to end up first. The\ndistribution is not uniform.\nMoral: Random generation can be very subtle."
+    },
+    {
+      "source": "L5 p.2",
+      "text": "Correlation Analysis\nTwo factors are correlated when values of x\nhas some predictive power on the value of y.\nThe correlation coefficient of X and Y measures\nthe degree to which Y is a function of X (and\nvisa versa).\nCorrelation ranges from -1 (anti-correlated) to 1\n(fully correlated) through 0 (uncorrelated)."
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an exam coach. Answer ONLY from the course material in the CONTEXT below.\nIf the answer is not in the context, reply exactly: \"I can't find this in your material.\" and do not guess.\nDo not use outside knowledge, do not write code, do not call tools.\nKeep the answer short and always cite the source as [deck, page], for example [L5 p.4]."
+    },
+    {
+      "role": "user",
+      "content": "We are studying Steven Skiena's Data Science lecture slides (L5 Correlation, L10 Statistical Significance).\n\nCONTEXT:\n[L10 p.24]\nYes, there is a difference\nExperiments constructing 1 million random\npermutations shows that algorithm 1 is uniform,\nbut algorithm 2 is not.\n\nst. dev. 1 = 166.1\nst. dev. 2 = 20,932.9\n\n[L10 p.10]\nThe T-Test\nTwo means differ significantly if:\n● The mean difference is relatively large\n● The standard deviations are small enough\n● The samples are large enough\nWelch’s t-statistic is:\nwhere s^2 is the sample variance.\nSignificance is looked up in a table.\n\n[L10 p.25]\nWhy is it Uniform?\nThe first algorithm picks a random choice for\nthe first position, then leaves it alone and\nrecurs. It generates random permutations.\nThe second algorithm gives subsequent\nelements a better chance to end up first. The\ndistribution is not uniform.\nMoral: Random generation can be very subtle.\n\n[L5 p.2]\nCorrelation Analysis\nTwo factors are correlated when values of x\nhas some predictive power on the value of y.\nThe correlation coefficient of X and Y measures\nthe degree to which Y is a function of X (and\nvisa versa).\nCorrelation ranges from -1 (anti-correlated) to 1\n(fully correlated) through 0 (uncorrelated).\n\nQUESTION: What are the standard deviations of the 1-million-permutation experiment for algorithm 1 and algorithm 2?"
+    }
+  ],
+  "timestamp_utc": "2026-12-02T23:56:07Z",
+  "review_status": "requires_review",
+  "answer": "[L10 p.24]",
+  "seconds": 2.204,
+  "ollama_response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-12-02T23:56:09.4853996Z",
+    "message": {
+      "role": "assistant",
+      "content": "[L10 p.24]"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 180592500,
+    "load_duration": 13070200,
+    "prompt_eval_count": 439,
+    "prompt_eval_cached_count": 438,
+    "prompt_eval_duration": 22533000,
+    "eval_count": 9,
+    "eval_duration": 124428000
+  },
+  "auto_check": "wrong / hallucination?"
+}

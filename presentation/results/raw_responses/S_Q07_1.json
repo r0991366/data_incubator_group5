@@ -1,0 +1,65 @@
+{
+  "configuration": "S",
+  "id": 7,
+  "question": "What does the deck say about Kendall's tau?",
+  "expected": "I can't find that",
+  "expected_source": "-",
+  "run": 1,
+  "model": "qwen2.5:3b",
+  "temperature": 0.1,
+  "num_ctx": 4096,
+  "num_predict": 384,
+  "seed": 42,
+  "retriever": "bm25",
+  "top_k": 4,
+  "retrieved": [
+    {
+      "source": "L10 p.2",
+      "text": "Study Time vs. Exam Grades\nSurvey result\nfrom classes\nat a high\nschool\n(r=-0.798)\nWhat’s going\non here?"
+    },
+    {
+      "source": "L5 p.17",
+      "text": "Granger Causality Testing\nY “Granger causes” X if there is greater\ncorrelation with a time lag.\nSays nothing about direct vs. indirect causes.\n\n\n\n\nDid his causality test win Granger the Nobel Prize?"
+    },
+    {
+      "source": "L5 p.10",
+      "text": "The Significance of Significance\nSignificance testing measures if there is a “real”\nrelationship, instead of being random chance.\nIt does not measure whether the relationship is\nimportant, typically called “effect size”."
+    },
+    {
+      "source": "L10 p.10 (supplement)",
+      "text": "=== L10 Statistical Significance, slide 10: Welch's t-statistic ===\nt = (mean1 - mean2) / sqrt( s1^2 / n1 + s2^2 / n2 ),  where s^2 is the sample variance."
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an exam coach. Answer ONLY from the course material in the CONTEXT below.\nIf the answer is not in the context, reply exactly: \"I can't find this in your material.\" and do not guess.\nDo not use outside knowledge, do not write code, do not call tools.\nKeep the answer short and always cite the source as [deck, page], for example [L5 p.4]."
+    },
+    {
+      "role": "user",
+      "content": "We are studying Steven Skiena's Data Science lecture slides (L5 Correlation, L10 Statistical Significance).\n\nCONTEXT:\n[L10 p.2]\nStudy Time vs. Exam Grades\nSurvey result\nfrom classes\nat a high\nschool\n(r=-0.798)\nWhat’s going\non here?\n\n[L5 p.17]\nGranger Causality Testing\nY “Granger causes” X if there is greater\ncorrelation with a time lag.\nSays nothing about direct vs. indirect causes.\n\n\n\n\nDid his causality test win Granger the Nobel Prize?\n\n[L5 p.10]\nThe Significance of Significance\nSignificance testing measures if there is a “real”\nrelationship, instead of being random chance.\nIt does not measure whether the relationship is\nimportant, typically called “effect size”.\n\n[L10 p.10 (supplement)]\n=== L10 Statistical Significance, slide 10: Welch's t-statistic ===\nt = (mean1 - mean2) / sqrt( s1^2 / n1 + s2^2 / n2 ),  where s^2 is the sample variance.\n\nQUESTION: What does the deck say about Kendall's tau?"
+    }
+  ],
+  "timestamp_utc": "2026-12-02T23:56:09Z",
+  "review_status": "requires_review",
+  "answer": "I can't find this in your material.",
+  "seconds": 2.111,
+  "ollama_response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-12-02T23:56:11.5980904Z",
+    "message": {
+      "role": "assistant",
+      "content": "I can't find this in your material."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 92081400,
+    "load_duration": 8875300,
+    "prompt_eval_count": 350,
+    "prompt_eval_cached_count": 163,
+    "prompt_eval_duration": 20853000,
+    "eval_count": 10,
+    "eval_duration": 47253000
+  },
+  "auto_check": "dont_know"
+}

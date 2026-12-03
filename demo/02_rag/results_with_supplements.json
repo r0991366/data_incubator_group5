@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "question": "What Pearson r does the deck give for smoking and mortality rate?",
+    "runs": [
+      {
+        "answer": "According to [L5 p.4], the Pearson correlation between Smoking and mortality rate is r = 0.716.",
+        "sources": [
+          "L5 p.4",
+          "L5 p.13",
+          "L10 p.22",
+          "L10 p.2"
+        ],
+        "score": "correct",
+        "seconds": 1.8
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "If r=0.94, how much of the variance in y does x explain, per the deck?",
+    "runs": [
+      {
+        "answer": "According to [L5 p.6], 1-r^2 = V(r)/V(y), and r = 0.94. Therefore, \n1-0.94 = V(r)/V(y)\n0.06 = V(r)/V(y)\n\nSince r^2 estimates the fraction of variance in Y explained by X, we have:\nr^2 = 0.94^2\n= 0.8836\n\nSo, r^2 explains approximately 88.36% of the variance in y.\n\nHowever, according to [L5 p.5], r^2 estimates the fraction of variance in Y explained by X. Therefore, \nr^2 = 0.8836 explains approximately 88.36% of V(y).",
+        "sources": [
+          "L5 p.6",
+          "L5 p.5",
+          "L5 p.3 (supplement)",
+          "L5 p.13"
+        ],
+        "score": "wrong / hallucination?",
+        "seconds": 5.6
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "At which values of Pearson r does the deck say effects are small, medium and large?",
+    "runs": [
+      {
+        "answer": "According to [L10 p.15], the deck states that:\n\n* Small effects start at 0.2\n* Medium effects start at 0.5\n* Large effects start at 0.8",
+        "sources": [
+          "L10 p.15",
+          "L5 p.9",
+          "L5 p.3",
+          "L10 p.5"
+        ],
+        "score": "correct",
+        "seconds": 2.4
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "What is the critical value of r (two-sided) for N=10 at the 0.05 level?",
+    "runs": [
+      {
+        "answer": "According to [L5 p.8], for N = 10 and a significance level of 0.05, the critical value of r (two-sided) is 0.632.",
+        "sources": [
+          "L5 p.8 (supplement)",
+          "L10 p.13",
+          "L10 p.13 (supplement)",
+          "L10 p.2"
+        ],
+        "score": "correct",
+        "seconds": 3.7
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "What r does the deck show for study time versus exam grades, and what explains it?",
+    "runs": [
+      {
+        "answer": "According to [L10 p.2], the correlation coefficient (r) between Study Time and Exam Grades is -0.798.\n\nAccording to [L5 p.5], this means that the square of the sample correlation coefficient (-0.798)^2 estimates the fraction of the variance in Y (Exam Grades) explained by X (Study Time).",
+        "sources": [
+          "L10 p.2",
+          "L10 p.7",
+          "L5 p.5",
+          "L5 p.10"
+        ],
+        "score": "wrong / hallucination?",
+        "seconds": 2.9
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "What are the standard deviations of the 1-million-permutation experiment for algorithm 1 and algorithm 2?",
+    "runs": [
+      {
+        "answer": "[L10 p.24]\nThe standard deviations of the 1-million-permutation experiment for algorithm 1 and algorithm 2 are:\nst. dev. 1 = 166.1\nst. dev. 2 = 20,932.9",
+        "sources": [
+          "L10 p.24",
+          "L10 p.10",
+          "L10 p.25",
+          "L5 p.6"
+        ],
+        "score": "correct",
+        "seconds": 2.6
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "What does the deck say about Kendall's tau?",
+    "runs": [
+      {
+        "answer": "I can't find this in your material.",
+        "sources": [
+          "L10 p.2",
+          "L5 p.17",
+          "L5 p.10",
+          "L10 p.22"
+        ],
+        "score": "dont_know",
+        "seconds": 1.1
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "What does the deck say about the Mann-Whitney U test?",
+    "runs": [
+      {
+        "answer": "I can't find this in your material.",
+        "sources": [
+          "L5 p.17",
+          "L10 p.22",
+          "L5 p.10",
+          "L10 p.20"
+        ],
+        "score": "dont_know",
+        "seconds": 1.1
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "When is the exam, and how are the grades weighted?",
+    "runs": [
+      {
+        "answer": "Unfortunately, I can't find this in your material.",
+        "sources": [
+          "L10 p.2",
+          "L10 p.5",
+          "L5 p.2",
+          "L5 p.11"
+        ],
+        "score": "dont_know",
+        "seconds": 1.2
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "What does the slide \"The Significance of Significance\" say?",
+    "runs": [
+      {
+        "answer": "[deck, page] [L5 p.10]\n\nAccording to the slides, significance testing measures if there is a “real” relationship, instead of being random chance. It does not measure whether the relationship is important, typically called “effect size”.",
+        "sources": [
+          "L5 p.10",
+          "L10 p.22",
+          "L10 p.20",
+          "L10 p.14"
+        ],
+        "score": "check by hand",
+        "seconds": 2.3
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Drug A cured 19 of 34 patients and drug B cured 14 of 21. Does the deck say B is better?",
+    "runs": [
+      {
+        "answer": "No, [L5 p.14]. The deck does not say that B is better than A based on the correlation alone. It mentions possible explanations for a correlation between the two data sets, including causality in both directions and spurious correlations.",
+        "sources": [
+          "L10 p.6",
+          "L5 p.14",
+          "L5 p.18 (supplement)",
+          "L5 p.11"
+        ],
+        "score": "check by hand",
+        "seconds": 2.4
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Does the deck say correlation implies causation? Give its example.",
+    "runs": [
+      {
+        "answer": "No, it doesn't. [L5 p.13] states that \"Correlation does not mean causation.\" It provides an example of strong correlation between margarine consumption and divorce rate in Maine, but notes that police presence is correlated with crime rates without implying causation.",
+        "sources": [
+          "L5 p.13",
+          "L10 p.22",
+          "L5 p.18 (supplement)",
+          "L5 p.10"
+        ],
+        "score": "correct",
+        "seconds": 2.5
+      }
+    ]
+  }
+]

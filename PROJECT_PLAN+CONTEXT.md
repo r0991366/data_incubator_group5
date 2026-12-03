@@ -1,5 +1,15 @@
 # Exam Coach: project plan and context (Data Incubator, group 5)
 
+> **Execution update, 3 December 2026:** [presentation/HANDOFF.md](presentation/HANDOFF.md) and [presentation/PROJECT_STATUS.md](presentation/PROJECT_STATUS.md) supersede old unchecked task estimates and predicted demo outcomes below. Original plan retained for attribution/context. Do not promise that baseline hallucinates or RAG answers correctly before inspecting actual evidence.
+>
+> Florian's separately supplied ZIP is imported unchanged into `demo/02_rag`; originals are preserved under `contributions/florian`. His actual implementation is a Python local Ollama retrieval runner (53 slide chunks, optional 62 with supplements, hybrid embeddings/BM25), with instructions for a separately configured WebUI collection. It was not an already-configured WebUI deployment. No second RAG framework was introduced.
+>
+> Fresh experiments use installed local `qwen2.5:3b`, temperature 0.1, context 4096, seed 42, limit384 generated tokens, one independent call per question. Original-material BM25, coach-prompt and supplementary conditions remain separate. Historical `llama3.2:3b` results cannot be merged with these. The live UI retains pinned v0.13.5, localhost-only port3000, authenticated access, and local Ollama `nomic-embed-text` embeddings. Persistent embedding settings were updated through the installed API because environment defaults do not replace values already seeded in its volume.
+>
+> Source verification: original PDFs remain untouched. Q10's key was corrected because L5 p10 says real-vs-random relationship and not importance/effect size, whereas L10 p14 discusses sample size. L10 p15 really does specify Pearson0.2/0.5/0.8; L5 p8 critical table0.632 confirmed visually. No generic convention was substituted.
+>
+> Actual MCP uses official `mcp==1.28.0`, a fixed read-only NIST educational URL, local Qwen tool calling and recorded protocol evidence. It is not manual page text inserted into a prompt. The model's omitted citation is preserved. See the MCP README for live/recorded/manual fallback distinctions and separate WebUI integration status. Quiz prompt tests expose imperfect compliance; v2 is a separate live-demo intervention, not silently substituted into benchmark C.
+
 > **Read this first.** It is written for two audiences: the team members (8 people) and any AI assistant
 > (Claude, ChatGPT, Copilot, a local model) that helps with this repo. Keep it up to date. If you change a
 > decision, change it here.

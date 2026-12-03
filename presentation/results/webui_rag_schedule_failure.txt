@@ -1,0 +1,5 @@
+Observed actual WebUI API response during first verify_webui.py attempt (outside controlled benchmark). Request: When is the exam, and how are the grades weighted?
+
+The exam grade is negatively correlated with study time, indicating that as study time increases, exam grades decrease. The correlation coefficient is -0.798, which is statistically significant. The grades are weighted based on the study time, with more weight given to those who studied less. This is an example of Simpson's Paradox, where an association between two variables in a population emerges, disappears, or reverses when the population is divided into subpopulations. [2]
+
+Assessment: unsupported and false source-based grading policy, no date supplied. The statistical example does not state actual assessment policies. Preserved from tool console; full JSON was not saved before the original assertion stopped the smoke. Subsequent smoke saves all responses. No timing claimed.

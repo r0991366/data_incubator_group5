@@ -1,0 +1,27 @@
+﻿ M .gitignore
+ M PROJECT_PLAN+CONTEXT.md
+ M README.md
+ M SETUP.md
+ M demo/02_rag/results.md
+ M docker-compose.yml
+ M test_questions.md
+?? PROJECT_STATUS.md
+?? contributions/
+?? demo/02_rag/README.md
+?? demo/02_rag/original_repository/
+?? demo/02_rag/results.json
+?? demo/02_rag/results_with_supplements.json
+?? demo/02_rag/results_with_supplements.md
+?? demo/02_rag/run_rag.py
+?? demo/03_exam_coach/
+?? demo/04_mcp/
+?? presentation/
+?? scripts/configure_webui.py
+?? scripts/evaluate.py
+?? scripts/smoke.py
+?? scripts/start-demo.ps1
+?? scripts/summarize_evaluation.py
+?? scripts/test_hybrid.py
+?? scripts/test_webui_live_coach.py
+?? scripts/verify_webui.py
+?? scripts/webui_mcp.py

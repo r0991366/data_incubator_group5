@@ -1,0 +1,365 @@
+{
+  "purpose": "Focused faithful Florian hybrid smoke, not primary benchmark; six calls, no aggregate accuracy score",
+  "rows": [
+    {
+      "supplements": false,
+      "question_id": 1,
+      "question": "What Pearson r does the deck give for smoking and mortality rate?",
+      "retrieval": "hybrid BM25+cosine 0.5 each",
+      "embedding_model": "nomic-embed-text",
+      "retrieved": [
+        {
+          "source": "L5 p.4",
+          "text": "Representative Pearson Correlations\n● SAT scores and freshman GPA (r=0.47)\n● SAT scores and economic status (r=0.42)\n● Income and coronary disease (r=-0.717)\n● Smoking and mortality rate (r=0.716)\n● Video games and violent behavior (r=0.19)"
+        },
+        {
+          "source": "L5 p.13",
+          "text": "https://tylervigen.com/spurious/correlation/5920_per-capita-\n consumption-of-margarine_correlates-with_the-divorce-rate-in-maine\n\nCorrelation vs. Causation\nCorrelation does not mean causation.\nThe number of police active in a precinct\ncorrelated strongly with the local crime rate, but\nthe police do not cause the crime."
+        },
+        {
+          "source": "L5 p.3",
+          "text": "Formulas on the board\n\nThe Pearson Correlation Coefficient\nThe numerator defines the covariance, which\ndetermines the sign but not the scale.\n\n\n\n\nA point (x,y) makes a positive contribution to r\nwhen both are above or below their means."
+        },
+        {
+          "source": "L10 p.2",
+          "text": "Study Time vs. Exam Grades\nSurvey result\nfrom classes\nat a high\nschool\n(r=-0.798)\nWhat’s going\non here?"
+        }
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an exam coach. Answer ONLY from the course material in the CONTEXT below.\nIf the answer is not in the context, reply exactly: \"I can't find this in your material.\" and do not guess.\nDo not use outside knowledge, do not write code, do not call tools.\nKeep the answer short and always cite the source as [deck, page], for example [L5 p.4]."
+        },
+        {
+          "role": "user",
+          "content": "We are studying Steven Skiena's Data Science lecture slides (L5 Correlation, L10 Statistical Significance).\n\nCONTEXT:\n[L5 p.4]\nRepresentative Pearson Correlations\n● SAT scores and freshman GPA (r=0.47)\n● SAT scores and economic status (r=0.42)\n● Income and coronary disease (r=-0.717)\n● Smoking and mortality rate (r=0.716)\n● Video games and violent behavior (r=0.19)\n\n[L5 p.13]\nhttps://tylervigen.com/spurious/correlation/5920_per-capita-\n consumption-of-margarine_correlates-with_the-divorce-rate-in-maine\n\nCorrelation vs. Causation\nCorrelation does not mean causation.\nThe number of police active in a precinct\ncorrelated strongly with the local crime rate, but\nthe police do not cause the crime.\n\n[L5 p.3]\nFormulas on the board\n\nThe Pearson Correlation Coefficient\nThe numerator defines the covariance, which\ndetermines the sign but not the scale.\n\n\n\n\nA point (x,y) makes a positive contribution to r\nwhen both are above or below their means.\n\n[L10 p.2]\nStudy Time vs. Exam Grades\nSurvey result\nfrom classes\nat a high\nschool\n(r=-0.798)\nWhat’s going\non here?\n\nQUESTION: What Pearson r does the deck give for smoking and mortality rate?"
+        }
+      ],
+      "model": "qwen2.5:3b",
+      "settings": {
+        "temperature": 0.1,
+        "seed": 42,
+        "num_ctx": 4096,
+        "num_predict": 384
+      },
+      "response": {
+        "model": "qwen2.5:3b",
+        "created_at": "2026-12-03T00:01:52.7555471Z",
+        "message": {
+          "role": "assistant",
+          "content": "[L5 p.4] r=0.716"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 380390500,
+        "load_duration": 3286200,
+        "prompt_eval_count": 409,
+        "prompt_eval_cached_count": 290,
+        "prompt_eval_duration": 122932000,
+        "eval_count": 14,
+        "eval_duration": 242105000
+      },
+      "seconds": 2.415
+    },
+    {
+      "supplements": false,
+      "question_id": 4,
+      "question": "What is the critical value of r (two-sided) for N=10 at the 0.05 level?",
+      "retrieval": "hybrid BM25+cosine 0.5 each",
+      "embedding_model": "nomic-embed-text",
+      "retrieved": [
+        {
+          "source": "L10 p.13",
+          "text": "20 H0 rejections.. 5% ..\n\n The Bonferroni Correction\n A statistical significance of 0.05 means there is\n a probability 1/20 this result came by chance.\n Thus fishing expeditions which test millions of\n hypotheses must be held to higher standards!\n In testing n hypotheses, one must rise to a\n level of to be considered significant at the\n level of alpha. 2 tests on the board,\n kimball inequality"
+        },
+        {
+          "source": "L5 p.9",
+          "text": "Interpreting Correlation: Significance\nThe statistical significance of a correlation\ndepends upon the sample size as well as r.\nEven small correlations become significant (at the\n0.05 level) with large-enough sample sizes.\n\nThis motivates “big data” multiple parameter\nmodels: each single correlation may explain/predict\nonly small effects, but large numbers of weak but\nindependent correlations may together have strong\npredictive power."
+        },
+        {
+          "source": "L10 p.2",
+          "text": "Study Time vs. Exam Grades\nSurvey result\nfrom classes\nat a high\nschool\n(r=-0.798)\nWhat’s going\non here?"
+        },
+        {
+          "source": "L5 p.22",
+          "text": "Linear Brain in Visualisation\n\nNormalizing Skewed Distributions\nTaking the logarithm of a value before analysis\nis useful for power laws and ratios."
+        }
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an exam coach. Answer ONLY from the course material in the CONTEXT below.\nIf the answer is not in the context, reply exactly: \"I can't find this in your material.\" and do not guess.\nDo not use outside knowledge, do not write code, do not call tools.\nKeep the answer short and always cite the source as [deck, page], for example [L5 p.4]."
+        },
+        {
+          "role": "user",
+          "content": "We are studying Steven Skiena's Data Science lecture slides (L5 Correlation, L10 Statistical Significance).\n\nCONTEXT:\n[L10 p.13]\n20 H0 rejections.. 5% ..\n\n The Bonferroni Correction\n A statistical significance of 0.05 means there is\n a probability 1/20 this result came by chance.\n Thus fishing expeditions which test millions of\n hypotheses must be held to higher standards!\n In testing n hypotheses, one must rise to a\n level of to be considered significant at the\n level of alpha. 2 tests on the board,\n kimball inequality\n\n[L5 p.9]\nInterpreting Correlation: Significance\nThe statistical significance of a correlation\ndepends upon the sample size as well as r.\nEven small correlations become significant (at the\n0.05 level) with large-enough sample sizes.\n\nThis motivates “big data” multiple parameter\nmodels: each single correlation may explain/predict\nonly small effects, but large numbers of weak but\nindependent correlations may together have strong\npredictive power.\n\n[L10 p.2]\nStudy Time vs. Exam Grades\nSurvey result\nfrom classes\nat a high\nschool\n(r=-0.798)\nWhat’s going\non here?\n\n[L5 p.22]\nLinear Brain in Visualisation\n\nNormalizing Skewed Distributions\nTaking the logarithm of a value before analysis\nis useful for power laws and ratios.\n\nQUESTION: What is the critical value of r (two-sided) for N=10 at the 0.05 level?"
+        }
+      ],
+      "model": "qwen2.5:3b",
+      "settings": {
+        "temperature": 0.1,
+        "seed": 42,
+        "num_ctx": 4096,
+        "num_predict": 384
+      },
+      "response": {
+        "model": "qwen2.5:3b",
+        "created_at": "2026-12-03T00:01:57.14566Z",
+        "message": {
+          "role": "assistant",
+          "content": "I can't find this in your material."
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 281048100,
+        "load_duration": 8702200,
+        "prompt_eval_count": 430,
+        "prompt_eval_cached_count": 123,
+        "prompt_eval_duration": 213184000,
+        "eval_count": 10,
+        "eval_duration": 42846000
+      },
+      "seconds": 2.324
+    },
+    {
+      "supplements": false,
+      "question_id": 5,
+      "question": "What r does the deck show for study time versus exam grades, and what explains it?",
+      "retrieval": "hybrid BM25+cosine 0.5 each",
+      "embedding_model": "nomic-embed-text",
+      "retrieved": [
+        {
+          "source": "L10 p.2",
+          "text": "Study Time vs. Exam Grades\nSurvey result\nfrom classes\nat a high\nschool\n(r=-0.798)\nWhat’s going\non here?"
+        },
+        {
+          "source": "L5 p.5",
+          "text": "Interpreting Correlations: r2\nThe square of the sample correlation coefficient\nr2 estimates the fraction of the variance in Y\nexplained by X in a simple linear regression.\nThus the predictive value of a correlation\ndecreases quadratically with r.\nThe correlation between height and weight\nis approximately 0.8, meaning it explains\nabout ⅔ of the variance."
+        },
+        {
+          "source": "L10 p.7",
+          "text": "Significance and Classification\nIn building a classifier to distinguish between\ntwo classes, it pays to know whether input\nvariables show a real difference among\nclasses.\nIs the length distribution of spam different than\nthat of real mail?"
+        },
+        {
+          "source": "L5 p.10",
+          "text": "The Significance of Significance\nSignificance testing measures if there is a “real”\nrelationship, instead of being random chance.\nIt does not measure whether the relationship is\nimportant, typically called “effect size”."
+        }
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an exam coach. Answer ONLY from the course material in the CONTEXT below.\nIf the answer is not in the context, reply exactly: \"I can't find this in your material.\" and do not guess.\nDo not use outside knowledge, do not write code, do not call tools.\nKeep the answer short and always cite the source as [deck, page], for example [L5 p.4]."
+        },
+        {
+          "role": "user",
+          "content": "We are studying Steven Skiena's Data Science lecture slides (L5 Correlation, L10 Statistical Significance).\n\nCONTEXT:\n[L10 p.2]\nStudy Time vs. Exam Grades\nSurvey result\nfrom classes\nat a high\nschool\n(r=-0.798)\nWhat’s going\non here?\n\n[L5 p.5]\nInterpreting Correlations: r2\nThe square of the sample correlation coefficient\nr2 estimates the fraction of the variance in Y\nexplained by X in a simple linear regression.\nThus the predictive value of a correlation\ndecreases quadratically with r.\nThe correlation between height and weight\nis approximately 0.8, meaning it explains\nabout ⅔ of the variance.\n\n[L10 p.7]\nSignificance and Classification\nIn building a classifier to distinguish between\ntwo classes, it pays to know whether input\nvariables show a real difference among\nclasses.\nIs the length distribution of spam different than\nthat of real mail?\n\n[L5 p.10]\nThe Significance of Significance\nSignificance testing measures if there is a “real”\nrelationship, instead of being random chance.\nIt does not measure whether the relationship is\nimportant, typically called “effect size”.\n\nQUESTION: What r does the deck show for study time versus exam grades, and what explains it?"
+        }
+      ],
+      "model": "qwen2.5:3b",
+      "settings": {
+        "temperature": 0.1,
+        "seed": 42,
+        "num_ctx": 4096,
+        "num_predict": 384
+      },
+      "response": {
+        "model": "qwen2.5:3b",
+        "created_at": "2026-12-03T00:02:01.5490539Z",
+        "message": {
+          "role": "assistant",
+          "content": "[L5 p.2]"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 231842700,
+        "load_duration": 8900400,
+        "prompt_eval_count": 372,
+        "prompt_eval_cached_count": 123,
+        "prompt_eval_duration": 166557000,
+        "eval_count": 7,
+        "eval_duration": 38927000
+      },
+      "seconds": 2.291
+    },
+    {
+      "supplements": true,
+      "question_id": 1,
+      "question": "What Pearson r does the deck give for smoking and mortality rate?",
+      "retrieval": "hybrid BM25+cosine 0.5 each",
+      "embedding_model": "nomic-embed-text",
+      "retrieved": [
+        {
+          "source": "L5 p.4",
+          "text": "Representative Pearson Correlations\n● SAT scores and freshman GPA (r=0.47)\n● SAT scores and economic status (r=0.42)\n● Income and coronary disease (r=-0.717)\n● Smoking and mortality rate (r=0.716)\n● Video games and violent behavior (r=0.19)"
+        },
+        {
+          "source": "L5 p.13",
+          "text": "https://tylervigen.com/spurious/correlation/5920_per-capita-\n consumption-of-margarine_correlates-with_the-divorce-rate-in-maine\n\nCorrelation vs. Causation\nCorrelation does not mean causation.\nThe number of police active in a precinct\ncorrelated strongly with the local crime rate, but\nthe police do not cause the crime."
+        },
+        {
+          "source": "L5 p.3",
+          "text": "Formulas on the board\n\nThe Pearson Correlation Coefficient\nThe numerator defines the covariance, which\ndetermines the sign but not the scale.\n\n\n\n\nA point (x,y) makes a positive contribution to r\nwhen both are above or below their means."
+        },
+        {
+          "source": "L5 p.3 (supplement)",
+          "text": "=== L5 Correlation, slide 3: Pearson correlation coefficient ===\nr = sum_{i=1..n} (X_i - mean(X)) (Y_i - mean(Y))\n    / ( sqrt(sum (X_i - mean(X))^2) * sqrt(sum (Y_i - mean(Y))^2) )\nThe numerator is the covariance (sign, not scale)."
+        }
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an exam coach. Answer ONLY from the course material in the CONTEXT below.\nIf the answer is not in the context, reply exactly: \"I can't find this in your material.\" and do not guess.\nDo not use outside knowledge, do not write code, do not call tools.\nKeep the answer short and always cite the source as [deck, page], for example [L5 p.4]."
+        },
+        {
+          "role": "user",
+          "content": "We are studying Steven Skiena's Data Science lecture slides (L5 Correlation, L10 Statistical Significance).\n\nCONTEXT:\n[L5 p.4]\nRepresentative Pearson Correlations\n● SAT scores and freshman GPA (r=0.47)\n● SAT scores and economic status (r=0.42)\n● Income and coronary disease (r=-0.717)\n● Smoking and mortality rate (r=0.716)\n● Video games and violent behavior (r=0.19)\n\n[L5 p.13]\nhttps://tylervigen.com/spurious/correlation/5920_per-capita-\n consumption-of-margarine_correlates-with_the-divorce-rate-in-maine\n\nCorrelation vs. Causation\nCorrelation does not mean causation.\nThe number of police active in a precinct\ncorrelated strongly with the local crime rate, but\nthe police do not cause the crime.\n\n[L5 p.3]\nFormulas on the board\n\nThe Pearson Correlation Coefficient\nThe numerator defines the covariance, which\ndetermines the sign but not the scale.\n\n\n\n\nA point (x,y) makes a positive contribution to r\nwhen both are above or below their means.\n\n[L5 p.3 (supplement)]\n=== L5 Correlation, slide 3: Pearson correlation coefficient ===\nr = sum_{i=1..n} (X_i - mean(X)) (Y_i - mean(Y))\n    / ( sqrt(sum (X_i - mean(X))^2) * sqrt(sum (Y_i - mean(Y))^2) )\nThe numerator is the covariance (sign, not scale).\n\nQUESTION: What Pearson r does the deck give for smoking and mortality rate?"
+        }
+      ],
+      "model": "qwen2.5:3b",
+      "settings": {
+        "temperature": 0.1,
+        "seed": 42,
+        "num_ctx": 4096,
+        "num_predict": 384
+      },
+      "response": {
+        "model": "qwen2.5:3b",
+        "created_at": "2026-12-03T00:02:08.4712566Z",
+        "message": {
+          "role": "assistant",
+          "content": "[L5 p.4]"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 187095200,
+        "load_duration": 6326800,
+        "prompt_eval_count": 454,
+        "prompt_eval_cached_count": 349,
+        "prompt_eval_duration": 64873000,
+        "eval_count": 7,
+        "eval_duration": 85508000
+      },
+      "seconds": 2.254
+    },
+    {
+      "supplements": true,
+      "question_id": 4,
+      "question": "What is the critical value of r (two-sided) for N=10 at the 0.05 level?",
+      "retrieval": "hybrid BM25+cosine 0.5 each",
+      "embedding_model": "nomic-embed-text",
+      "retrieved": [
+        {
+          "source": "L5 p.8 (supplement)",
+          "text": "=== L5 Correlation, slide 8: Kritische waarden van r (tweezijdig) ===\n(Dutch slide, source label \"Cursustekst statistiek\". Critical values of r, two-sided.\n Columns are the significance level; rows are the sample size N. The slide shows N = 4 to 15.)\n\nN    .20    .10    .05    .02    .01    .001\n4    0.800  0.900  0.950  0.980  0.990  0.999\n5    0.687  0.805  0.878  0.934  0.959  0.991\n6    0.608  0.729  0.811  0.882  0.917  0.974\n7    0.551  0.669  0.755  0.833  0.875  0.951\n8    0.507  0.621  0.707  0.789  0.834  0.925\n9    0.472  0.582  0.666  0.750  0.798  0.898\n10   0.443  0.549  0.632  0.715  0.765  0.872\n11   0.419  0.521  0.602  0.685  0.735  0.847\n12   0.398  0.497  0.576  0.658  0.708  0.823\n13   0.380  0.476  0.553  0.634  0.684  0.801\n14   0.365  0.457  0.532  0.612  0.661  0.780\n15   0.351  0.441  0.514  0.592  0.641  0.760\n\nExample: N = 10, level .05 (two-sided) -> critical r = 0.632."
+        },
+        {
+          "source": "L10 p.13",
+          "text": "20 H0 rejections.. 5% ..\n\n The Bonferroni Correction\n A statistical significance of 0.05 means there is\n a probability 1/20 this result came by chance.\n Thus fishing expeditions which test millions of\n hypotheses must be held to higher standards!\n In testing n hypotheses, one must rise to a\n level of to be considered significant at the\n level of alpha. 2 tests on the board,\n kimball inequality"
+        },
+        {
+          "source": "L10 p.13 (supplement)",
+          "text": "=== L10 slide 13: Bonferroni correction ===\nTesting n hypotheses: a result must reach level alpha / n to count as significant at level alpha."
+        },
+        {
+          "source": "L10 p.11 (supplement)",
+          "text": "=== L10 slide 11: Kolmogorov-Smirnov test ===\nD_{n,n'} = sup_x | F_{1,n}(x) - F_{2,n'}(x) |\nThe distributions differ if D_{n,n'} > c(alpha) * sqrt( (n + n') / (n * n') ), at significance level alpha."
+        }
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an exam coach. Answer ONLY from the course material in the CONTEXT below.\nIf the answer is not in the context, reply exactly: \"I can't find this in your material.\" and do not guess.\nDo not use outside knowledge, do not write code, do not call tools.\nKeep the answer short and always cite the source as [deck, page], for example [L5 p.4]."
+        },
+        {
+          "role": "user",
+          "content": "We are studying Steven Skiena's Data Science lecture slides (L5 Correlation, L10 Statistical Significance).\n\nCONTEXT:\n[L5 p.8 (supplement)]\n=== L5 Correlation, slide 8: Kritische waarden van r (tweezijdig) ===\n(Dutch slide, source label \"Cursustekst statistiek\". Critical values of r, two-sided.\n Columns are the significance level; rows are the sample size N. The slide shows N = 4 to 15.)\n\nN    .20    .10    .05    .02    .01    .001\n4    0.800  0.900  0.950  0.980  0.990  0.999\n5    0.687  0.805  0.878  0.934  0.959  0.991\n6    0.608  0.729  0.811  0.882  0.917  0.974\n7    0.551  0.669  0.755  0.833  0.875  0.951\n8    0.507  0.621  0.707  0.789  0.834  0.925\n9    0.472  0.582  0.666  0.750  0.798  0.898\n10   0.443  0.549  0.632  0.715  0.765  0.872\n11   0.419  0.521  0.602  0.685  0.735  0.847\n12   0.398  0.497  0.576  0.658  0.708  0.823\n13   0.380  0.476  0.553  0.634  0.684  0.801\n14   0.365  0.457  0.532  0.612  0.661  0.780\n15   0.351  0.441  0.514  0.592  0.641  0.760\n\nExample: N = 10, level .05 (two-sided) -> critical r = 0.632.\n\n[L10 p.13]\n20 H0 rejections.. 5% ..\n\n The Bonferroni Correction\n A statistical significance of 0.05 means there is\n a probability 1/20 this result came by chance.\n Thus fishing expeditions which test millions of\n hypotheses must be held to higher standards!\n In testing n hypotheses, one must rise to a\n level of to be considered significant at the\n level of alpha. 2 tests on the board,\n kimball inequality\n\n[L10 p.13 (supplement)]\n=== L10 slide 13: Bonferroni correction ===\nTesting n hypotheses: a result must reach level alpha / n to count as significant at level alpha.\n\n[L10 p.11 (supplement)]\n=== L10 slide 11: Kolmogorov-Smirnov test ===\nD_{n,n'} = sup_x | F_{1,n}(x) - F_{2,n'}(x) |\nThe distributions differ if D_{n,n'} > c(alpha) * sqrt( (n + n') / (n * n') ), at significance level alpha.\n\nQUESTION: What is the critical value of r (two-sided) for N=10 at the 0.05 level?"
+        }
+      ],
+      "model": "qwen2.5:3b",
+      "settings": {
+        "temperature": 0.1,
+        "seed": 42,
+        "num_ctx": 4096,
+        "num_predict": 384
+      },
+      "response": {
+        "model": "qwen2.5:3b",
+        "created_at": "2026-12-03T00:02:12.9409291Z",
+        "message": {
+          "role": "assistant",
+          "content": "0.632 [L5 p.8]"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 349241100,
+        "load_duration": 4917900,
+        "prompt_eval_count": 1062,
+        "prompt_eval_cached_count": 1061,
+        "prompt_eval_duration": 63953000,
+        "eval_count": 13,
+        "eval_duration": 254044000
+      },
+      "seconds": 2.38
+    },
+    {
+      "supplements": true,
+      "question_id": 5,
+      "question": "What r does the deck show for study time versus exam grades, and what explains it?",
+      "retrieval": "hybrid BM25+cosine 0.5 each",
+      "embedding_model": "nomic-embed-text",
+      "retrieved": [
+        {
+          "source": "L10 p.2",
+          "text": "Study Time vs. Exam Grades\nSurvey result\nfrom classes\nat a high\nschool\n(r=-0.798)\nWhat’s going\non here?"
+        },
+        {
+          "source": "L5 p.5",
+          "text": "Interpreting Correlations: r2\nThe square of the sample correlation coefficient\nr2 estimates the fraction of the variance in Y\nexplained by X in a simple linear regression.\nThus the predictive value of a correlation\ndecreases quadratically with r.\nThe correlation between height and weight\nis approximately 0.8, meaning it explains\nabout ⅔ of the variance."
+        },
+        {
+          "source": "L10 p.7",
+          "text": "Significance and Classification\nIn building a classifier to distinguish between\ntwo classes, it pays to know whether input\nvariables show a real difference among\nclasses.\nIs the length distribution of spam different than\nthat of real mail?"
+        },
+        {
+          "source": "L5 p.10",
+          "text": "The Significance of Significance\nSignificance testing measures if there is a “real”\nrelationship, instead of being random chance.\nIt does not measure whether the relationship is\nimportant, typically called “effect size”."
+        }
+      ],
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an exam coach. Answer ONLY from the course material in the CONTEXT below.\nIf the answer is not in the context, reply exactly: \"I can't find this in your material.\" and do not guess.\nDo not use outside knowledge, do not write code, do not call tools.\nKeep the answer short and always cite the source as [deck, page], for example [L5 p.4]."
+        },
+        {
+          "role": "user",
+          "content": "We are studying Steven Skiena's Data Science lecture slides (L5 Correlation, L10 Statistical Significance).\n\nCONTEXT:\n[L10 p.2]\nStudy Time vs. Exam Grades\nSurvey result\nfrom classes\nat a high\nschool\n(r=-0.798)\nWhat’s going\non here?\n\n[L5 p.5]\nInterpreting Correlations: r2\nThe square of the sample correlation coefficient\nr2 estimates the fraction of the variance in Y\nexplained by X in a simple linear regression.\nThus the predictive value of a correlation\ndecreases quadratically with r.\nThe correlation between height and weight\nis approximately 0.8, meaning it explains\nabout ⅔ of the variance.\n\n[L10 p.7]\nSignificance and Classification\nIn building a classifier to distinguish between\ntwo classes, it pays to know whether input\nvariables show a real difference among\nclasses.\nIs the length distribution of spam different than\nthat of real mail?\n\n[L5 p.10]\nThe Significance of Significance\nSignificance testing measures if there is a “real”\nrelationship, instead of being random chance.\nIt does not measure whether the relationship is\nimportant, typically called “effect size”.\n\nQUESTION: What r does the deck show for study time versus exam grades, and what explains it?"
+        }
+      ],
+      "model": "qwen2.5:3b",
+      "settings": {
+        "temperature": 0.1,
+        "seed": 42,
+        "num_ctx": 4096,
+        "num_predict": 384
+      },
+      "response": {
+        "model": "qwen2.5:3b",
+        "created_at": "2026-12-03T00:02:17.2719608Z",
+        "message": {
+          "role": "assistant",
+          "content": "[L5 p.2]"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 238824600,
+        "load_duration": 11817400,
+        "prompt_eval_count": 372,
+        "prompt_eval_cached_count": 371,
+        "prompt_eval_duration": 30207000,
+        "eval_count": 7,
+        "eval_duration": 173480000
+      },
+      "seconds": 2.277
+    }
+  ]
+}

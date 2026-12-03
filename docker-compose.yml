@@ -15,10 +15,14 @@ services:
     image: ghcr.io/open-webui/open-webui:v0.13.5
     container_name: open-webui
     ports:
-      - "3000:8080"
+      - "127.0.0.1:3000:8080"
     environment:
       # Ollama running natively on the host
       OLLAMA_BASE_URL: http://host.docker.internal:11434
+      # Use the verified local embedding model; avoid first-start Hugging Face downloads.
+      RAG_EMBEDDING_ENGINE: ollama
+      RAG_EMBEDDING_MODEL: nomic-embed-text
+      RAG_OLLAMA_BASE_URL: http://host.docker.internal:11434
       # Decision: no cloud models in the demo
       ENABLE_OPENAI_API: "false"
       # No telemetry

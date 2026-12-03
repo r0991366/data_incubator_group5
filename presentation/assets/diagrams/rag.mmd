@@ -1,0 +1,8 @@
+flowchart LR
+  T[Original extracted L5 and L10] --> P[Split on form-feed: slide chunks]
+  P --> R[Florian retrieval: hybrid or disclosed BM25]
+  Q[Question] --> R
+  R --> K[Top four source-labelled chunks]
+  K --> G[Grounding prompt and question]
+  G --> O[Local Ollama generation]
+  O --> E[Answer, passages, timing and scoring]

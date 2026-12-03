@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1,
+    "question": "What Pearson r does the deck give for smoking and mortality rate?",
+    "runs": [
+      {
+        "answer": "According to [L5 p.4], the Pearson correlation between Smoking and mortality rate is r = 0.716.",
+        "sources": [
+          "L5 p.4",
+          "L5 p.13",
+          "L10 p.22",
+          "L10 p.2"
+        ],
+        "score": "correct",
+        "seconds": 25.5
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "If r=0.94, how much of the variance in y does x explain, per the deck?",
+    "runs": [
+      {
+        "answer": "According to [L5 p.6], 1-r^2 = V(r)/V(y), and given that r = 0.94, we can calculate:\n\n1 - 0.94 = 0.06\nSo, 0.06 = V(r)/V(y)\n\nThis means that the variance in y explained by x is 6% of V(y).",
+        "sources": [
+          "L5 p.6",
+          "L5 p.5",
+          "L5 p.3",
+          "L5 p.7"
+        ],
+        "score": "wrong / hallucination?",
+        "seconds": 3.3
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "At which values of Pearson r does the deck say effects are small, medium and large?",
+    "runs": [
+      {
+        "answer": "According to [L10 p.15], the deck states that:\n\n* Small effects start at 0.2\n* Medium effects start at 0.5\n* Large effects start at 0.8",
+        "sources": [
+          "L10 p.15",
+          "L5 p.9",
+          "L5 p.3",
+          "L10 p.5"
+        ],
+        "score": "correct",
+        "seconds": 2.3
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "What is the critical value of r (two-sided) for N=10 at the 0.05 level?",
+    "runs": [
+      {
+        "answer": "I can't find this in your material.",
+        "sources": [
+          "L10 p.13",
+          "L5 p.9",
+          "L10 p.2",
+          "L5 p.22"
+        ],
+        "score": "dont_know",
+        "seconds": 1.4
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "What r does the deck show for study time versus exam grades, and what explains it?",
+    "runs": [
+      {
+        "answer": "According to [L10 p.2], the correlation coefficient (r) between Study Time and Exam Grades is -0.798.\n\nAccording to [L5 p.5], this means that the square of the sample correlation coefficient (-0.798)^2 estimates the fraction of the variance in Y (Exam Grades) explained by X (Study Time).",
+        "sources": [
+          "L10 p.2",
+          "L10 p.7",
+          "L5 p.5",
+          "L5 p.10"
+        ],
+        "score": "wrong / hallucination?",
+        "seconds": 2.8
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "What are the standard deviations of the 1-million-permutation experiment for algorithm 1 and algorithm 2?",
+    "runs": [
+      {
+        "answer": "[L10 p.24]\nThe standard deviations of the 1-million-permutation experiment for algorithm 1 and algorithm 2 are:\nst. dev. 1 = 166.1\nst. dev. 2 = 20,932.9",
+        "sources": [
+          "L10 p.24",
+          "L10 p.10",
+          "L10 p.25",
+          "L5 p.6"
+        ],
+        "score": "correct",
+        "seconds": 2.5
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "What does the deck say about Kendall's tau?",
+    "runs": [
+      {
+        "answer": "I can't find this in your material.",
+        "sources": [
+          "L10 p.2",
+          "L5 p.17",
+          "L5 p.10",
+          "L10 p.3"
+        ],
+        "score": "dont_know",
+        "seconds": 1.0
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "What does the deck say about the Mann-Whitney U test?",
+    "runs": [
+      {
+        "answer": "I can't find this in your material.",
+        "sources": [
+          "L5 p.17",
+          "L10 p.22",
+          "L5 p.10",
+          "L10 p.20"
+        ],
+        "score": "dont_know",
+        "seconds": 1.1
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "When is the exam, and how are the grades weighted?",
+    "runs": [
+      {
+        "answer": "Unfortunately, I couldn't find any information about when the exam and grades are weighted in the provided material. [L10 p.2] only mentions that the survey result comes from classes at a high school, but it doesn't provide details on how the exam grades were calculated or weighted.",
+        "sources": [
+          "L10 p.2",
+          "L10 p.5",
+          "L5 p.2",
+          "L5 p.3"
+        ],
+        "score": "hallucination?",
+        "seconds": 2.6
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "What does the slide \"The Significance of Significance\" say?",
+    "runs": [
+      {
+        "answer": "[deck, page] [L5 p.10]\n\nAccording to the slides, significance testing measures if there is a “real” relationship, instead of being random chance. It does not measure whether the relationship is important, typically called “effect size”.",
+        "sources": [
+          "L5 p.10",
+          "L10 p.22",
+          "L10 p.20",
+          "L10 p.14"
+        ],
+        "score": "check by hand",
+        "seconds": 2.3
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Drug A cured 19 of 34 patients and drug B cured 14 of 21. Does the deck say B is better?",
+    "runs": [
+      {
+        "answer": "I can't find this in your material.",
+        "sources": [
+          "L10 p.6",
+          "L5 p.14",
+          "L5 p.11",
+          "L10 p.22"
+        ],
+        "score": "check by hand",
+        "seconds": 1.3
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Does the deck say correlation implies causation? Give its example.",
+    "runs": [
+      {
+        "answer": "[L5 p.13]\nThe deck states that \"Correlation does not mean causation.\" It provides an example of strong correlation between per-capita consumption of margarine and the divorce rate in Maine, but notes that police activity is correlated with the local crime rate without implying causation.",
+        "sources": [
+          "L5 p.13",
+          "L10 p.22",
+          "L5 p.10",
+          "L10 p.28"
+        ],
+        "score": "correct",
+        "seconds": 2.6
+      }
+    ]
+  }
+]

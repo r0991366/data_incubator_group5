@@ -1,0 +1,65 @@
+{
+  "configuration": "S",
+  "id": 8,
+  "question": "What does the deck say about the Mann-Whitney U test?",
+  "expected": "I can't find that",
+  "expected_source": "-",
+  "run": 1,
+  "model": "qwen2.5:3b",
+  "temperature": 0.1,
+  "num_ctx": 4096,
+  "num_predict": 384,
+  "seed": 42,
+  "retriever": "bm25",
+  "top_k": 4,
+  "retrieved": [
+    {
+      "source": "L5 p.17",
+      "text": "Granger Causality Testing\nY “Granger causes” X if there is greater\ncorrelation with a time lag.\nSays nothing about direct vs. indirect causes.\n\n\n\n\nDid his causality test win Granger the Nobel Prize?"
+    },
+    {
+      "source": "L10 p.22",
+      "text": "Get stat assistance\n\nPermutation Test Caveat!\nPermutation tests give you the probability of\nyour data given your hypothesis.\nThis is not the same as the probability of your\nhypothesis given your data, which is the\ntraditional goal of significance testing.\nThe real strength of your conclusion does not\ninfinitely increase with more permutations!"
+    },
+    {
+      "source": "L5 p.10",
+      "text": "The Significance of Significance\nSignificance testing measures if there is a “real”\nrelationship, instead of being random chance.\nIt does not measure whether the relationship is\nimportant, typically called “effect size”."
+    },
+    {
+      "source": "L10 p.20",
+      "text": "T or Z test on the board\n\nSignificance of a Permutation Test\nThe rank of the real data among the random\npermutations determines significance:"
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an exam coach. Answer ONLY from the course material in the CONTEXT below.\nIf the answer is not in the context, reply exactly: \"I can't find this in your material.\" and do not guess.\nDo not use outside knowledge, do not write code, do not call tools.\nKeep the answer short and always cite the source as [deck, page], for example [L5 p.4]."
+    },
+    {
+      "role": "user",
+      "content": "We are studying Steven Skiena's Data Science lecture slides (L5 Correlation, L10 Statistical Significance).\n\nCONTEXT:\n[L5 p.17]\nGranger Causality Testing\nY “Granger causes” X if there is greater\ncorrelation with a time lag.\nSays nothing about direct vs. indirect causes.\n\n\n\n\nDid his causality test win Granger the Nobel Prize?\n\n[L10 p.22]\nGet stat assistance\n\nPermutation Test Caveat!\nPermutation tests give you the probability of\nyour data given your hypothesis.\nThis is not the same as the probability of your\nhypothesis given your data, which is the\ntraditional goal of significance testing.\nThe real strength of your conclusion does not\ninfinitely increase with more permutations!\n\n[L5 p.10]\nThe Significance of Significance\nSignificance testing measures if there is a “real”\nrelationship, instead of being random chance.\nIt does not measure whether the relationship is\nimportant, typically called “effect size”.\n\n[L10 p.20]\nT or Z test on the board\n\nSignificance of a Permutation Test\nThe rank of the real data among the random\npermutations determines significance:\n\nQUESTION: What does the deck say about the Mann-Whitney U test?"
+    }
+  ],
+  "timestamp_utc": "2026-12-02T23:56:11Z",
+  "review_status": "requires_review",
+  "answer": "I can't find this in your material.",
+  "seconds": 2.129,
+  "ollama_response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-12-02T23:56:13.7289937Z",
+    "message": {
+      "role": "assistant",
+      "content": "I can't find this in your material."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 101344800,
+    "load_duration": 13499800,
+    "prompt_eval_count": 361,
+    "prompt_eval_cached_count": 119,
+    "prompt_eval_duration": 26374000,
+    "eval_count": 10,
+    "eval_duration": 49433000
+  },
+  "auto_check": "dont_know"
+}

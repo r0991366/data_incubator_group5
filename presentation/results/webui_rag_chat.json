@@ -1,0 +1,33 @@
+{
+  "id": "qwen2.5:3b-424b7685-86c2-4172-b83c-e91b8ee42842",
+  "created": 1796256094,
+  "model": "qwen2.5:3b",
+  "choices": [
+    {
+      "index": 0,
+      "logprobs": null,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "I can't find this in your material."
+      }
+    }
+  ],
+  "object": "chat.completion",
+  "usage": {
+    "input_tokens": 59,
+    "output_tokens": 10,
+    "total_tokens": 69,
+    "prompt_tokens": 59,
+    "completion_tokens": 10,
+    "response_token/s": 95.0,
+    "prompt_token/s": 573.68,
+    "total_duration": 233679200,
+    "load_duration": 8996700,
+    "prompt_eval_count": 59,
+    "prompt_eval_duration": 102845000,
+    "eval_count": 10,
+    "eval_duration": 105268000,
+    "approximate_total": "0h0m0s"
+  }
+}

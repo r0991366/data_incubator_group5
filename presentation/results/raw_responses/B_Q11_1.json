@@ -1,0 +1,65 @@
+{
+  "configuration": "B",
+  "id": 11,
+  "question": "Drug A cured 19 of 34 patients and drug B cured 14 of 21. Does the deck say B is better?",
+  "expected": "The deck only poses the question (L10 p.6); it gives no verdict.",
+  "expected_source": "L10 p.6",
+  "run": 1,
+  "model": "qwen2.5:3b",
+  "temperature": 0.1,
+  "num_ctx": 4096,
+  "num_predict": 384,
+  "seed": 42,
+  "retriever": "bm25",
+  "top_k": 4,
+  "retrieved": [
+    {
+      "source": "L10 p.6",
+      "text": "Medical Statistics\nEvaluating the efficacy of drug treatments is a\nclassically difficult problem.\nDrug A cured 19 of 34 patients. Drug B cured\n14 of 21 patients. Is B better than A?\nFDA approval of new drugs rests on such\ntrials/analysis, and can add/subtract billions\nfrom the value of drug companies."
+    },
+    {
+      "source": "L5 p.14",
+      "text": "Possible A/B Correlation Explanations\n● A causes B\n● B causes A\n● C causes both A and B\n● Spurious correlations\n (butter production in Bangladesh)\nSocial scientists are very good at\nnot ascribing causality to correlations"
+    },
+    {
+      "source": "L5 p.10",
+      "text": "The Significance of Significance\nSignificance testing measures if there is a “real”\nrelationship, instead of being random chance.\nIt does not measure whether the relationship is\nimportant, typically called “effect size”."
+    },
+    {
+      "source": "L5 p.11",
+      "text": "Spearman Rank Correlation\nCounts the number of disordered pairs, not\nhow well the data fits a line.\nThus better with non-linear relationships and\noutliers."
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an exam coach. Answer ONLY from the course material in the CONTEXT below.\nIf the answer is not in the context, reply exactly: \"I can't find this in your material.\" and do not guess.\nDo not use outside knowledge, do not write code, do not call tools.\nKeep the answer short and always cite the source as [deck, page], for example [L5 p.4]."
+    },
+    {
+      "role": "user",
+      "content": "We are studying Steven Skiena's Data Science lecture slides (L5 Correlation, L10 Statistical Significance).\n\nCONTEXT:\n[L10 p.6]\nMedical Statistics\nEvaluating the efficacy of drug treatments is a\nclassically difficult problem.\nDrug A cured 19 of 34 patients. Drug B cured\n14 of 21 patients. Is B better than A?\nFDA approval of new drugs rests on such\ntrials/analysis, and can add/subtract billions\nfrom the value of drug companies.\n\n[L5 p.14]\nPossible A/B Correlation Explanations\n● A causes B\n● B causes A\n● C causes both A and B\n● Spurious correlations\n (butter production in Bangladesh)\nSocial scientists are very good at\nnot ascribing causality to correlations\n\n[L5 p.10]\nThe Significance of Significance\nSignificance testing measures if there is a “real”\nrelationship, instead of being random chance.\nIt does not measure whether the relationship is\nimportant, typically called “effect size”.\n\n[L5 p.11]\nSpearman Rank Correlation\nCounts the number of disordered pairs, not\nhow well the data fits a line.\nThus better with non-linear relationships and\noutliers.\n\nQUESTION: Drug A cured 19 of 34 patients and drug B cured 14 of 21. Does the deck say B is better?"
+    }
+  ],
+  "timestamp_utc": "2026-12-02T23:54:40Z",
+  "review_status": "requires_review",
+  "answer": "I can't find this in your material.",
+  "seconds": 2.157,
+  "ollama_response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-12-02T23:54:42.1759483Z",
+    "message": {
+      "role": "assistant",
+      "content": "I can't find this in your material."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 127643800,
+    "load_duration": 16995100,
+    "prompt_eval_count": 394,
+    "prompt_eval_cached_count": 123,
+    "prompt_eval_duration": 28685000,
+    "eval_count": 10,
+    "eval_duration": 52290000
+  },
+  "auto_check": "check by hand"
+}

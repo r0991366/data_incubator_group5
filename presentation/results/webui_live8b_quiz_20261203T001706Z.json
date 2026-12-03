@@ -1,0 +1,428 @@
+{
+  "model": "dolphin-llama3:8b",
+  "benchmark_included": false,
+  "template_repair_applied": true,
+  "first_response": {
+    "sources": [
+      {
+        "source": {
+          "type": "collection",
+          "id": "63a0a657-16db-4bbc-8aed-94c7a15e89b2"
+        },
+        "document": [
+          "The square of the sample correlation coefficient\nr2 estimates the fraction of the variance in Y\nexplained by X in a simple linear regression.\nThus the predictive value of a correlation\ndecreases quadratically with r.\nThe correlation between height and weight\nis approximately 0.8, meaning it explains\nabout ⅔ of the variance.\nVariance Reduction and “R^2”\nIf there is a good linear fit f(x), then the\nresiduals y-f(x) will have lower variance than y.\nGenerally speaking,\n1-r^2 = V(r)/ V(y)\nHere r =0.94,\nexplaining 88.4% of\nV(y).\nhttps://rpsychologist.com/correlation/\nCoefficient of Determination\nSS_res = residual sum of squares error (y - f(x))^2\nSS_tot = total sum of squares\nR^2 = coefficient of determination\nModels better than linear regression can produce a\nbetter R^2.\nCursustekst statistiek\nInterpreting Correlation: Significance\nThe statistical significance of a correlation\ndepends upon the sample size as well as r.\nEven small correlations become significant (at the",
+          "CSE 519: Data Science\nSteven Skiena\nStony Brook University\nLecture 5: Correlation\nCorrelation Analysis\nTwo factors are correlated when values of x\nhas some predictive power on the value of y.\nThe correlation coefficient of X and Y measures\nthe degree to which Y is a function of X (and\nvisa versa).\nCorrelation ranges from -1 (anti-correlated) to 1\n(fully correlated) through 0 (uncorrelated).\nFormulas on the board\nThe Pearson Correlation Coefficient\nThe numerator defines the covariance, which\ndetermines the sign but not the scale.\nA point (x,y) makes a positive contribution to r\nwhen both are above or below their means.\nRepresentative Pearson Correlations\n● SAT scores and freshman GPA (r=0.47)\n● SAT scores and economic status (r=0.42)\n● Income and coronary disease (r=-0.717)\n● Smoking and mortality rate (r=0.716)\n● Video games and violent behavior (r=0.19)\nInterpreting Correlations: r2\nThe square of the sample correlation coefficient\nr2 estimates the fraction of the variance in Y",
+          "but the full set can be computed in O(n log n)\nvia the Fast Fourier Transform (FFT).\nGranger Causality Testing\nY “Granger causes” X if there is greater\ncorrelation with a time lag.\nSays nothing about direct vs. indirect causes.\nDid his causality test win Granger the Nobel Prize?\nOn the board\nLogarithms\nThe logarithm is the inverse exponential\nfunction, i.e.\nWe will use them here for reasons different\nthan in algorithms courses:\nSumming logs of probabilities is more\nnumerically stable than multiplying them:\nOn the board\nLogarithms and Ratios\nRatios of two similar quantities (e.g new_price /\nold_price) behave differently when reflecting\nincreases vs. decreases.\n200/100 is 200% above baseline, but 100/200\nis 50% below despite being similar changes!\nTaking the log of the ratios yield equal\ndisplacement: 1.0 and -1.0 (for base-2 logs)\nAlways Plot Logarithms of Ratios!\nOn the board\nLogarithms and Power Laws\nTaking the logarithm of variables with a power\nlaw distribution brings them more in line with",
+          "Taking the logarithm of variables with a power\nlaw distribution brings them more in line with\ntraditional distributions.\nMy wealth is roughly the same number of logs\nfrom typical students as I am from Bill Gates!\nLinear Brain in Visualisation\nNormalizing Skewed Distributions\nTaking the logarithm of a value before analysis\nis useful for power laws and ratios.",
+          "CSE 591: Data Science\nSteven Skiena\nStony Brook University\nLecture 10: Statistical Significance\nStudy Time vs. Exam Grades\nSurvey result\nfrom classes\nat a high\nschool\n(r=-0.798)\nWhat’s going\non here?\nSimpson’s Paradox\nSimpson's Paradox\nis a statistical\nphenomenon where\nan association\nbetween two\nvariables in a\npopulation emerges,\ndisappears or\nreverses when the\npopulation is divided\ninto subpopulations.\nhttps://www.goodreads.com/book/show/13588394-the-signal-and-the-noise\nTalking to Statisticians\nStatisticians are primarily concerned with\nwhether observations on data are significant.\nData miners are primarily concerned with\nwhether their observations are interesting.\nI have never had a satisfying conversation with\na statistician, but...\nHypothesis testing on the board?\nWhen is an Observation Meaningful?\nComputational analysis readily finds patterns\nand correlations in large data sets.\nBut when is a pattern significant?\nSufficiently strong correlations on large data",
+          "depends upon the sample size as well as r.\nEven small correlations become significant (at the\n0.05 level) with large-enough sample sizes.\nThis motivates “big data” multiple parameter\nmodels: each single correlation may explain/predict\nonly small effects, but large numbers of weak but\nindependent correlations may together have strong\npredictive power.\nThe Significance of Significance\nSignificance testing measures if there is a “real”\nrelationship, instead of being random chance.\nIt does not measure whether the relationship is\nimportant, typically called “effect size”.\nSpearman Rank Correlation\nCounts the number of disordered pairs, not\nhow well the data fits a line.\nThus better with non-linear relationships and\noutliers.\nComputing Spearman Correlation\nLet rank(x_i) be the rank position of x_i in\nsorted order, from 1 to n. Then:\nwhere d_i = rank(x_i) - rank(y_i).\nIt is the Pearson correlation of the X and Y\nvalue ranks, so it ranges from -1 to 1.\nhttps://tylervigen.com/spurious/correlation/5920_per-capita-",
+          "Each point in a circle is described by a radius r\nand angle a, but drawing them uniformly at\nrandom picks too many points near the center.\nThe inner half circle is smaller than the outer half!\nIndependently sampling x and y give points\nuniform in the box, so discarding those outside the\ncircle leaves a uniform distribution.\nSampling in One Dimension\nTo sample from any probability distribution,\nconvert it to its cumulative distribution (cdf).\nSelecting a probability p in [0,1] now maps to a\nvalue in the cdf:\nDimaggio’s Hitting Streak\nOne of baseball’s most amazing records is Joe\nDimaggio’s 56-game hitting streak.\nBut how unusual is such a long streak in the\ncontext of his career?\nHe played 1736 games, with 2214 hits in 6821\nat bats.\nThus he got a hit in roughly 79% of his games.\nMonte Carlo Simulation\nWe can use random numbers to simulate when\nhe got hits in over a synthetic “career”, and\ncompute the length of the longest streak.\nAfter simulating 100,000 Dimaggio career’s, we",
+          "https://tylervigen.com/spurious/correlation/5920_per-capita-\nconsumption-of-margarine_correlates-with_the-divorce-rate-in-maine\nCorrelation vs. Causation\nCorrelation does not mean causation.\nThe number of police active in a precinct\ncorrelated strongly with the local crime rate, but\nthe police do not cause the crime.\nPossible A/B Correlation Explanations\n● A causes B\n● B causes A\n● C causes both A and B\n● Spurious correlations\n(butter production in Bangladesh)\nSocial scientists are very good at\nnot ascribing causality to correlations\nAutocorrelation and Periodicity\nTime-series data often exhibits cycles which\naffect its interpretation.\nSales in different businesses may well have 7\nday, 30 day, 365 day, and 4*365 day cycles.\nA cycle of length k can be identified by\nunexpectedly large autocorrelation between\nS[t] and S[t+k] for all 0 < t < n-k.\nThe Autocorrelation Function\nComputing the lag-k autocorrelation takes O(n),\nbut the full set can be computed in O(n log n)\nvia the Fast Fourier Transform (FFT).",
+          "this difference significant?\nDifferences in Distributions\nIt becomes easier to distinguish two\ndistributions as the means move apart...\n... or the variance decreases:\nThe T-Test\nTwo means differ significantly if:\n● The mean difference is relatively large\n● The standard deviations are small enough\n● The samples are large enough\nWelch’s t-statistic is:\nwhere s^2 is the sample variance.\nSignificance is looked up in a table.\nThe Kolmogorov-Smirnov Test\nThis test measures whether two samples are\ndrawn from same distribution by the maximum\ndifference in their cdf.\nThe distributions differ if:\nand\nat a significance of alpha.\nNormality Testing\nWe can perform the KS-test where one\ndistribution is sampled from the theoretical\ndistribution:\n20 H0 rejections.. 5% ..\nThe Bonferroni Correction\nA statistical significance of 0.05 means there is\na probability 1/20 this result came by chance.\nThus fishing expeditions which test millions of\nhypotheses must be held to higher standards!",
+          "compute the length of the longest streak.\nAfter simulating 100,000 Dimaggio career’s, we\nget a frequency distribution of longest streaks.\nSimulation Results\nIn only 44/100000 simulated careers (1/2272)\ndid he have a streak of at least 56 games.\nThus the length is quite out of line with\nwhat is expected from him, though he hit\nin 61 straight games in the minors.\nThe second longest streak of any major\nleague hitter is only 44 games, so it is out\nof line with everyone else as well.\nClosed-form results could presumably\nfollow from analyzing a Poisson\ndistribution, but this requires more skill."
+        ],
+        "metadata": [
+          {
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "file_id": "a62121b8-6ced-4963-afeb-9ba01d4ffe26",
+            "name": "L5_Correlation.txt",
+            "file_hash": "29e97f3fd523f7823a9bc76e283961fbf0e8348032dec98125ca74d8f06d2fa3",
+            "content_type": "text/plain",
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d",
+            "hash": "e50e798af797f04a11d2738bdc05f1a7d72b0a4e6ee0a24cbd21f16dd6f289ee",
+            "start_index": 0,
+            "source": "L5_Correlation.txt",
+            "size": 5423
+          },
+          {
+            "name": "L5_Correlation.txt",
+            "source": "L5_Correlation.txt",
+            "content_type": "text/plain",
+            "start_index": 0,
+            "hash": "e50e798af797f04a11d2738bdc05f1a7d72b0a4e6ee0a24cbd21f16dd6f289ee",
+            "file_hash": "29e97f3fd523f7823a9bc76e283961fbf0e8348032dec98125ca74d8f06d2fa3",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "size": 5423,
+            "file_id": "a62121b8-6ced-4963-afeb-9ba01d4ffe26",
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d"
+          },
+          {
+            "file_id": "a62121b8-6ced-4963-afeb-9ba01d4ffe26",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "hash": "e50e798af797f04a11d2738bdc05f1a7d72b0a4e6ee0a24cbd21f16dd6f289ee",
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d",
+            "source": "L5_Correlation.txt",
+            "name": "L5_Correlation.txt",
+            "content_type": "text/plain",
+            "size": 5423,
+            "file_hash": "29e97f3fd523f7823a9bc76e283961fbf0e8348032dec98125ca74d8f06d2fa3",
+            "start_index": 0
+          },
+          {
+            "hash": "e50e798af797f04a11d2738bdc05f1a7d72b0a4e6ee0a24cbd21f16dd6f289ee",
+            "size": 5423,
+            "file_id": "a62121b8-6ced-4963-afeb-9ba01d4ffe26",
+            "name": "L5_Correlation.txt",
+            "content_type": "text/plain",
+            "file_hash": "29e97f3fd523f7823a9bc76e283961fbf0e8348032dec98125ca74d8f06d2fa3",
+            "source": "L5_Correlation.txt",
+            "start_index": 0,
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}"
+          },
+          {
+            "content_type": "text/plain",
+            "hash": "66e6427b4abbef938b8e9e18386aa8b1fb41622ecbf35a801a9732c9808998c9",
+            "size": 8572,
+            "source": "L10_Statistical_Significance.txt",
+            "start_index": 0,
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d",
+            "name": "L10_Statistical_Significance.txt",
+            "file_id": "cc5ce26a-b881-4314-ac82-5041d57e0c66",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "file_hash": "c37fa5d467b503767cb1fd2c652c72a3c7e54f1ca69a4d8cb048f31e6e2e0040"
+          },
+          {
+            "size": 5423,
+            "source": "L5_Correlation.txt",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "hash": "e50e798af797f04a11d2738bdc05f1a7d72b0a4e6ee0a24cbd21f16dd6f289ee",
+            "file_hash": "29e97f3fd523f7823a9bc76e283961fbf0e8348032dec98125ca74d8f06d2fa3",
+            "content_type": "text/plain",
+            "file_id": "a62121b8-6ced-4963-afeb-9ba01d4ffe26",
+            "start_index": 0,
+            "name": "L5_Correlation.txt",
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d"
+          },
+          {
+            "source": "L10_Statistical_Significance.txt",
+            "start_index": 0,
+            "file_hash": "c37fa5d467b503767cb1fd2c652c72a3c7e54f1ca69a4d8cb048f31e6e2e0040",
+            "name": "L10_Statistical_Significance.txt",
+            "content_type": "text/plain",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "hash": "66e6427b4abbef938b8e9e18386aa8b1fb41622ecbf35a801a9732c9808998c9",
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d",
+            "file_id": "cc5ce26a-b881-4314-ac82-5041d57e0c66",
+            "size": 8572
+          },
+          {
+            "start_index": 0,
+            "source": "L5_Correlation.txt",
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d",
+            "file_hash": "29e97f3fd523f7823a9bc76e283961fbf0e8348032dec98125ca74d8f06d2fa3",
+            "hash": "e50e798af797f04a11d2738bdc05f1a7d72b0a4e6ee0a24cbd21f16dd6f289ee",
+            "name": "L5_Correlation.txt",
+            "content_type": "text/plain",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "size": 5423,
+            "file_id": "a62121b8-6ced-4963-afeb-9ba01d4ffe26"
+          },
+          {
+            "name": "L10_Statistical_Significance.txt",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "hash": "66e6427b4abbef938b8e9e18386aa8b1fb41622ecbf35a801a9732c9808998c9",
+            "content_type": "text/plain",
+            "size": 8572,
+            "start_index": 0,
+            "source": "L10_Statistical_Significance.txt",
+            "file_id": "cc5ce26a-b881-4314-ac82-5041d57e0c66",
+            "file_hash": "c37fa5d467b503767cb1fd2c652c72a3c7e54f1ca69a4d8cb048f31e6e2e0040",
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d"
+          },
+          {
+            "file_hash": "c37fa5d467b503767cb1fd2c652c72a3c7e54f1ca69a4d8cb048f31e6e2e0040",
+            "file_id": "cc5ce26a-b881-4314-ac82-5041d57e0c66",
+            "start_index": 0,
+            "name": "L10_Statistical_Significance.txt",
+            "hash": "66e6427b4abbef938b8e9e18386aa8b1fb41622ecbf35a801a9732c9808998c9",
+            "content_type": "text/plain",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d",
+            "size": 8572,
+            "source": "L10_Statistical_Significance.txt"
+          }
+        ],
+        "distances": [
+          0.8833929598331451,
+          0.8033677637577057,
+          0.7958318293094635,
+          0.7943331599235535,
+          0.7865431308746338,
+          0.7815210223197937,
+          0.781277984380722,
+          0.7802339196205139,
+          0.7752096056938171,
+          0.7721567153930664
+        ],
+        "citation_ids": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2
+        ]
+      }
+    ],
+    "id": "dolphin-llama3:8b-a5796919-d838-4736-b0cb-8ff41904e42c",
+    "created": 1796257023,
+    "model": "dolphin-llama3:8b",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "What does the coefficient of determination, R^2, estimate in a simple linear regression model?"
+        }
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "input_tokens": 2978,
+      "output_tokens": 20,
+      "total_tokens": 2998,
+      "prompt_tokens": 2978,
+      "completion_tokens": 20,
+      "response_token/s": 114.81,
+      "prompt_token/s": 7830.97,
+      "total_duration": 595093300,
+      "load_duration": 7543200,
+      "prompt_eval_count": 2978,
+      "prompt_eval_duration": 380285000,
+      "eval_count": 20,
+      "eval_duration": 174206000,
+      "approximate_total": "0h0m0s"
+    }
+  },
+  "second_request": {
+    "model": "exam-coach-live",
+    "stream": false,
+    "files": [
+      {
+        "type": "collection",
+        "id": "63a0a657-16db-4bbc-8aed-94c7a15e89b2"
+      }
+    ],
+    "messages": [
+      {
+        "role": "user",
+        "content": "Quiz mode: ask one generated question about coefficient of determination. Wait for my attempt."
+      },
+      {
+        "role": "assistant",
+        "content": "What does the coefficient of determination, R^2, estimate in a simple linear regression model?"
+      },
+      {
+        "role": "user",
+        "content": "My answer: The coefficient of determination is r squared. If r is 0.94, then r squared is 0.8836, so about 88.4 percent of the variance is explained."
+      }
+    ]
+  },
+  "feedback": {
+    "sources": [
+      {
+        "source": {
+          "type": "collection",
+          "id": "63a0a657-16db-4bbc-8aed-94c7a15e89b2"
+        },
+        "document": [
+          "The square of the sample correlation coefficient\nr2 estimates the fraction of the variance in Y\nexplained by X in a simple linear regression.\nThus the predictive value of a correlation\ndecreases quadratically with r.\nThe correlation between height and weight\nis approximately 0.8, meaning it explains\nabout ⅔ of the variance.\nVariance Reduction and “R^2”\nIf there is a good linear fit f(x), then the\nresiduals y-f(x) will have lower variance than y.\nGenerally speaking,\n1-r^2 = V(r)/ V(y)\nHere r =0.94,\nexplaining 88.4% of\nV(y).\nhttps://rpsychologist.com/correlation/\nCoefficient of Determination\nSS_res = residual sum of squares error (y - f(x))^2\nSS_tot = total sum of squares\nR^2 = coefficient of determination\nModels better than linear regression can produce a\nbetter R^2.\nCursustekst statistiek\nInterpreting Correlation: Significance\nThe statistical significance of a correlation\ndepends upon the sample size as well as r.\nEven small correlations become significant (at the",
+          "but the full set can be computed in O(n log n)\nvia the Fast Fourier Transform (FFT).\nGranger Causality Testing\nY “Granger causes” X if there is greater\ncorrelation with a time lag.\nSays nothing about direct vs. indirect causes.\nDid his causality test win Granger the Nobel Prize?\nOn the board\nLogarithms\nThe logarithm is the inverse exponential\nfunction, i.e.\nWe will use them here for reasons different\nthan in algorithms courses:\nSumming logs of probabilities is more\nnumerically stable than multiplying them:\nOn the board\nLogarithms and Ratios\nRatios of two similar quantities (e.g new_price /\nold_price) behave differently when reflecting\nincreases vs. decreases.\n200/100 is 200% above baseline, but 100/200\nis 50% below despite being similar changes!\nTaking the log of the ratios yield equal\ndisplacement: 1.0 and -1.0 (for base-2 logs)\nAlways Plot Logarithms of Ratios!\nOn the board\nLogarithms and Power Laws\nTaking the logarithm of variables with a power\nlaw distribution brings them more in line with",
+          "Taking the logarithm of variables with a power\nlaw distribution brings them more in line with\ntraditional distributions.\nMy wealth is roughly the same number of logs\nfrom typical students as I am from Bill Gates!\nLinear Brain in Visualisation\nNormalizing Skewed Distributions\nTaking the logarithm of a value before analysis\nis useful for power laws and ratios.",
+          "CSE 519: Data Science\nSteven Skiena\nStony Brook University\nLecture 5: Correlation\nCorrelation Analysis\nTwo factors are correlated when values of x\nhas some predictive power on the value of y.\nThe correlation coefficient of X and Y measures\nthe degree to which Y is a function of X (and\nvisa versa).\nCorrelation ranges from -1 (anti-correlated) to 1\n(fully correlated) through 0 (uncorrelated).\nFormulas on the board\nThe Pearson Correlation Coefficient\nThe numerator defines the covariance, which\ndetermines the sign but not the scale.\nA point (x,y) makes a positive contribution to r\nwhen both are above or below their means.\nRepresentative Pearson Correlations\n● SAT scores and freshman GPA (r=0.47)\n● SAT scores and economic status (r=0.42)\n● Income and coronary disease (r=-0.717)\n● Smoking and mortality rate (r=0.716)\n● Video games and violent behavior (r=0.19)\nInterpreting Correlations: r2\nThe square of the sample correlation coefficient\nr2 estimates the fraction of the variance in Y",
+          "depends upon the sample size as well as r.\nEven small correlations become significant (at the\n0.05 level) with large-enough sample sizes.\nThis motivates “big data” multiple parameter\nmodels: each single correlation may explain/predict\nonly small effects, but large numbers of weak but\nindependent correlations may together have strong\npredictive power.\nThe Significance of Significance\nSignificance testing measures if there is a “real”\nrelationship, instead of being random chance.\nIt does not measure whether the relationship is\nimportant, typically called “effect size”.\nSpearman Rank Correlation\nCounts the number of disordered pairs, not\nhow well the data fits a line.\nThus better with non-linear relationships and\noutliers.\nComputing Spearman Correlation\nLet rank(x_i) be the rank position of x_i in\nsorted order, from 1 to n. Then:\nwhere d_i = rank(x_i) - rank(y_i).\nIt is the Pearson correlation of the X and Y\nvalue ranks, so it ranges from -1 to 1.\nhttps://tylervigen.com/spurious/correlation/5920_per-capita-",
+          "https://tylervigen.com/spurious/correlation/5920_per-capita-\nconsumption-of-margarine_correlates-with_the-divorce-rate-in-maine\nCorrelation vs. Causation\nCorrelation does not mean causation.\nThe number of police active in a precinct\ncorrelated strongly with the local crime rate, but\nthe police do not cause the crime.\nPossible A/B Correlation Explanations\n● A causes B\n● B causes A\n● C causes both A and B\n● Spurious correlations\n(butter production in Bangladesh)\nSocial scientists are very good at\nnot ascribing causality to correlations\nAutocorrelation and Periodicity\nTime-series data often exhibits cycles which\naffect its interpretation.\nSales in different businesses may well have 7\nday, 30 day, 365 day, and 4*365 day cycles.\nA cycle of length k can be identified by\nunexpectedly large autocorrelation between\nS[t] and S[t+k] for all 0 < t < n-k.\nThe Autocorrelation Function\nComputing the lag-k autocorrelation takes O(n),\nbut the full set can be computed in O(n log n)\nvia the Fast Fourier Transform (FFT).",
+          "this difference significant?\nDifferences in Distributions\nIt becomes easier to distinguish two\ndistributions as the means move apart...\n... or the variance decreases:\nThe T-Test\nTwo means differ significantly if:\n● The mean difference is relatively large\n● The standard deviations are small enough\n● The samples are large enough\nWelch’s t-statistic is:\nwhere s^2 is the sample variance.\nSignificance is looked up in a table.\nThe Kolmogorov-Smirnov Test\nThis test measures whether two samples are\ndrawn from same distribution by the maximum\ndifference in their cdf.\nThe distributions differ if:\nand\nat a significance of alpha.\nNormality Testing\nWe can perform the KS-test where one\ndistribution is sampled from the theoretical\ndistribution:\n20 H0 rejections.. 5% ..\nThe Bonferroni Correction\nA statistical significance of 0.05 means there is\na probability 1/20 this result came by chance.\nThus fishing expeditions which test millions of\nhypotheses must be held to higher standards!",
+          "CSE 591: Data Science\nSteven Skiena\nStony Brook University\nLecture 10: Statistical Significance\nStudy Time vs. Exam Grades\nSurvey result\nfrom classes\nat a high\nschool\n(r=-0.798)\nWhat’s going\non here?\nSimpson’s Paradox\nSimpson's Paradox\nis a statistical\nphenomenon where\nan association\nbetween two\nvariables in a\npopulation emerges,\ndisappears or\nreverses when the\npopulation is divided\ninto subpopulations.\nhttps://www.goodreads.com/book/show/13588394-the-signal-and-the-noise\nTalking to Statisticians\nStatisticians are primarily concerned with\nwhether observations on data are significant.\nData miners are primarily concerned with\nwhether their observations are interesting.\nI have never had a satisfying conversation with\na statistician, but...\nHypothesis testing on the board?\nWhen is an Observation Meaningful?\nComputational analysis readily finds patterns\nand correlations in large data sets.\nBut when is a pattern significant?\nSufficiently strong correlations on large data",
+          "Each point in a circle is described by a radius r\nand angle a, but drawing them uniformly at\nrandom picks too many points near the center.\nThe inner half circle is smaller than the outer half!\nIndependently sampling x and y give points\nuniform in the box, so discarding those outside the\ncircle leaves a uniform distribution.\nSampling in One Dimension\nTo sample from any probability distribution,\nconvert it to its cumulative distribution (cdf).\nSelecting a probability p in [0,1] now maps to a\nvalue in the cdf:\nDimaggio’s Hitting Streak\nOne of baseball’s most amazing records is Joe\nDimaggio’s 56-game hitting streak.\nBut how unusual is such a long streak in the\ncontext of his career?\nHe played 1736 games, with 2214 hits in 6821\nat bats.\nThus he got a hit in roughly 79% of his games.\nMonte Carlo Simulation\nWe can use random numbers to simulate when\nhe got hits in over a synthetic “career”, and\ncompute the length of the longest streak.\nAfter simulating 100,000 Dimaggio career’s, we",
+          "shows less height\ndifference by\ngender than the\noriginal data (l).\nT or Z test on the board\nSignificance of a Permutation Test\nThe rank of the real data among the random\npermutations determines significance:\nPerforming Permutation Tests\nThe more permutations you try (at least 1000),\nthe more impressive your significance can be.\nTypically we permute the values of fields\nacross records or time-points within a record.\nKeep comparisons apples-to-apples.\nIf your model shows decent performance\ntrained on random data, you have a problem.\nGet stat assistance\nPermutation Test Caveat!\nPermutation tests give you the probability of\nyour data given your hypothesis.\nThis is not the same as the probability of your\nhypothesis given your data, which is the\ntraditional goal of significance testing.\nThe real strength of your conclusion does not\ninfinitely increase with more permutations!\nConstructing Random Permutations\nConstructing truly random permutations is\nsurprisingly subtle. Which algorithm is right?\nor:"
+        ],
+        "metadata": [
+          {
+            "size": 5423,
+            "hash": "e50e798af797f04a11d2738bdc05f1a7d72b0a4e6ee0a24cbd21f16dd6f289ee",
+            "source": "L5_Correlation.txt",
+            "file_hash": "29e97f3fd523f7823a9bc76e283961fbf0e8348032dec98125ca74d8f06d2fa3",
+            "file_id": "a62121b8-6ced-4963-afeb-9ba01d4ffe26",
+            "content_type": "text/plain",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "start_index": 0,
+            "name": "L5_Correlation.txt",
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d"
+          },
+          {
+            "file_hash": "29e97f3fd523f7823a9bc76e283961fbf0e8348032dec98125ca74d8f06d2fa3",
+            "start_index": 0,
+            "name": "L5_Correlation.txt",
+            "source": "L5_Correlation.txt",
+            "file_id": "a62121b8-6ced-4963-afeb-9ba01d4ffe26",
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d",
+            "hash": "e50e798af797f04a11d2738bdc05f1a7d72b0a4e6ee0a24cbd21f16dd6f289ee",
+            "content_type": "text/plain",
+            "size": 5423,
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}"
+          },
+          {
+            "file_id": "a62121b8-6ced-4963-afeb-9ba01d4ffe26",
+            "name": "L5_Correlation.txt",
+            "file_hash": "29e97f3fd523f7823a9bc76e283961fbf0e8348032dec98125ca74d8f06d2fa3",
+            "hash": "e50e798af797f04a11d2738bdc05f1a7d72b0a4e6ee0a24cbd21f16dd6f289ee",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "start_index": 0,
+            "size": 5423,
+            "content_type": "text/plain",
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d",
+            "source": "L5_Correlation.txt"
+          },
+          {
+            "file_hash": "29e97f3fd523f7823a9bc76e283961fbf0e8348032dec98125ca74d8f06d2fa3",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "source": "L5_Correlation.txt",
+            "file_id": "a62121b8-6ced-4963-afeb-9ba01d4ffe26",
+            "content_type": "text/plain",
+            "start_index": 0,
+            "hash": "e50e798af797f04a11d2738bdc05f1a7d72b0a4e6ee0a24cbd21f16dd6f289ee",
+            "size": 5423,
+            "name": "L5_Correlation.txt",
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d"
+          },
+          {
+            "size": 5423,
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d",
+            "content_type": "text/plain",
+            "file_id": "a62121b8-6ced-4963-afeb-9ba01d4ffe26",
+            "name": "L5_Correlation.txt",
+            "source": "L5_Correlation.txt",
+            "start_index": 0,
+            "file_hash": "29e97f3fd523f7823a9bc76e283961fbf0e8348032dec98125ca74d8f06d2fa3",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "hash": "e50e798af797f04a11d2738bdc05f1a7d72b0a4e6ee0a24cbd21f16dd6f289ee"
+          },
+          {
+            "hash": "e50e798af797f04a11d2738bdc05f1a7d72b0a4e6ee0a24cbd21f16dd6f289ee",
+            "name": "L5_Correlation.txt",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "file_id": "a62121b8-6ced-4963-afeb-9ba01d4ffe26",
+            "source": "L5_Correlation.txt",
+            "file_hash": "29e97f3fd523f7823a9bc76e283961fbf0e8348032dec98125ca74d8f06d2fa3",
+            "start_index": 0,
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d",
+            "size": 5423,
+            "content_type": "text/plain"
+          },
+          {
+            "name": "L10_Statistical_Significance.txt",
+            "size": 8572,
+            "file_id": "cc5ce26a-b881-4314-ac82-5041d57e0c66",
+            "start_index": 0,
+            "content_type": "text/plain",
+            "file_hash": "c37fa5d467b503767cb1fd2c652c72a3c7e54f1ca69a4d8cb048f31e6e2e0040",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "source": "L10_Statistical_Significance.txt",
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d",
+            "hash": "66e6427b4abbef938b8e9e18386aa8b1fb41622ecbf35a801a9732c9808998c9"
+          },
+          {
+            "source": "L10_Statistical_Significance.txt",
+            "hash": "66e6427b4abbef938b8e9e18386aa8b1fb41622ecbf35a801a9732c9808998c9",
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d",
+            "start_index": 0,
+            "file_hash": "c37fa5d467b503767cb1fd2c652c72a3c7e54f1ca69a4d8cb048f31e6e2e0040",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "content_type": "text/plain",
+            "name": "L10_Statistical_Significance.txt",
+            "size": 8572,
+            "file_id": "cc5ce26a-b881-4314-ac82-5041d57e0c66"
+          },
+          {
+            "file_hash": "c37fa5d467b503767cb1fd2c652c72a3c7e54f1ca69a4d8cb048f31e6e2e0040",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "name": "L10_Statistical_Significance.txt",
+            "hash": "66e6427b4abbef938b8e9e18386aa8b1fb41622ecbf35a801a9732c9808998c9",
+            "source": "L10_Statistical_Significance.txt",
+            "start_index": 0,
+            "content_type": "text/plain",
+            "size": 8572,
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d",
+            "file_id": "cc5ce26a-b881-4314-ac82-5041d57e0c66"
+          },
+          {
+            "source": "L10_Statistical_Significance.txt",
+            "file_hash": "c37fa5d467b503767cb1fd2c652c72a3c7e54f1ca69a4d8cb048f31e6e2e0040",
+            "name": "L10_Statistical_Significance.txt",
+            "start_index": 0,
+            "file_id": "cc5ce26a-b881-4314-ac82-5041d57e0c66",
+            "hash": "66e6427b4abbef938b8e9e18386aa8b1fb41622ecbf35a801a9732c9808998c9",
+            "content_type": "text/plain",
+            "embedding_config": "{'engine': 'ollama', 'model': 'nomic-embed-text'}",
+            "size": 8572,
+            "created_by": "6d6502da-2020-4466-96fa-c8b6ad77505d"
+          }
+        ],
+        "distances": [
+          0.8866583406925201,
+          0.7839900851249695,
+          0.7838810086250305,
+          0.7765350341796875,
+          0.7677591443061829,
+          0.760213166475296,
+          0.7577148675918579,
+          0.7551113069057465,
+          0.7434490919113159,
+          0.7408860921859741
+        ],
+        "citation_ids": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "id": "dolphin-llama3:8b-ddabf3fa-2c55-4b5b-9691-6e4074c183fc",
+    "created": 1796257026,
+    "model": "dolphin-llama3:8b",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Correct. The coefficient of determination, R^2, estimates the fraction of the variance in Y explained by X in a simple linear regression model. In this case, if the correlation coefficient r is 0.94, then R^2 would be 0.8836, meaning approximately 88.4% of the variance is explained."
+        }
+      }
+    ],
+    "object": "chat.completion",
+    "usage": {
+      "input_tokens": 3119,
+      "output_tokens": 70,
+      "total_tokens": 3189,
+      "prompt_tokens": 3119,
+      "completion_tokens": 70,
+      "response_token/s": 111.86,
+      "prompt_token/s": 7699.68,
+      "total_duration": 1068234200,
+      "load_duration": 7738100,
+      "prompt_eval_count": 3119,
+      "prompt_eval_duration": 405082000,
+      "eval_count": 70,
+      "eval_duration": 625771000,
+      "approximate_total": "0h0m1s"
+    }
+  },
+  "review": "Actual API execution; human behavior review required. No visual verification."
+}

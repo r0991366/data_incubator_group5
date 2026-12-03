@@ -1,0 +1,172 @@
+C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\pydantic_settings\sources\utils.py:51: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(  # noqa: B028  (called from many sources at differing depths, so no stacklevel is correct)
+INFO:     Started server process [34604]
+INFO:     Waiting for application startup.
+StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)
+Created new transport with session ID: 65456cef13a64d098eaa8b7de5b9dbb6
+Processing request of type ListToolsRequest
+Processing request of type CallToolRequest
+HTTP Request: GET https://www.itl.nist.gov/div898/handbook/eda/section3/eda35c.htm "HTTP/1.1 200 OK"
+Terminating session: 65456cef13a64d098eaa8b7de5b9dbb6
+Error in standalone SSE writer
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\mcp\server\streamable_http.py", line 720, in standalone_sse_writer
+    async for event_message in standalone_stream_reader:
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\abc\_streams.py", line 37, in __anext__
+    return await self.receive()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\streams\memory.py", line 141, in receive
+    raise ClosedResourceError from None
+anyio.ClosedResourceError
+Created new transport with session ID: 29d5f278e87a4cb5bcbe2b5fa26d702e
+Created new transport with session ID: ff451c27d83c4a52b8d75e03de92d970
+Invalid Host header: evil.example
+Created new transport with session ID: 14b747d0004b4e07995840fb1867e9cf
+Created new transport with session ID: ee1e39ec358b470e830654eb40706d37
+Created new transport with session ID: 53e52f9d639b4c69843dba8c943e5847
+Processing request of type ListToolsRequest
+Terminating session: 53e52f9d639b4c69843dba8c943e5847
+Error in standalone SSE writer
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\mcp\server\streamable_http.py", line 720, in standalone_sse_writer
+    async for event_message in standalone_stream_reader:
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\abc\_streams.py", line 37, in __anext__
+    return await self.receive()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\streams\memory.py", line 141, in receive
+    raise ClosedResourceError from None
+anyio.ClosedResourceError
+Created new transport with session ID: a3fbba2c2ef44d85b4f0acbdc1679bc7
+Created new transport with session ID: 9ec930f5aa98473cb51a4f5948ea7e49
+Processing request of type ListToolsRequest
+Terminating session: 9ec930f5aa98473cb51a4f5948ea7e49
+Error in standalone SSE writer
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\mcp\server\streamable_http.py", line 720, in standalone_sse_writer
+    async for event_message in standalone_stream_reader:
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\abc\_streams.py", line 37, in __anext__
+    return await self.receive()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\streams\memory.py", line 141, in receive
+    raise ClosedResourceError from None
+anyio.ClosedResourceError
+Created new transport with session ID: 5cb36708e38f4ef9a63bf84547822e2a
+Created new transport with session ID: 9f0aaf8566ba4773aab436fce86bd962
+Processing request of type ListToolsRequest
+Terminating session: 9f0aaf8566ba4773aab436fce86bd962
+Error in standalone SSE writer
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\mcp\server\streamable_http.py", line 720, in standalone_sse_writer
+    async for event_message in standalone_stream_reader:
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\abc\_streams.py", line 37, in __anext__
+    return await self.receive()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\streams\memory.py", line 141, in receive
+    raise ClosedResourceError from None
+anyio.ClosedResourceError
+Created new transport with session ID: 47e27864b560422bb2ddbc13599a84bc
+Created new transport with session ID: e76084cd52e14cdf8dc1732a37217801
+Processing request of type ListToolsRequest
+Terminating session: e76084cd52e14cdf8dc1732a37217801
+Error in standalone SSE writer
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\mcp\server\streamable_http.py", line 720, in standalone_sse_writer
+    async for event_message in standalone_stream_reader:
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\abc\_streams.py", line 37, in __anext__
+    return await self.receive()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\streams\memory.py", line 141, in receive
+    raise ClosedResourceError from None
+anyio.ClosedResourceError
+Created new transport with session ID: c6abe38d88014217a54a2853007e2be1
+Created new transport with session ID: 758971ede94e40459816b38ebda3c691
+Processing request of type ListToolsRequest
+Terminating session: 758971ede94e40459816b38ebda3c691
+Error in standalone SSE writer
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\mcp\server\streamable_http.py", line 720, in standalone_sse_writer
+    async for event_message in standalone_stream_reader:
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\abc\_streams.py", line 37, in __anext__
+    return await self.receive()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\streams\memory.py", line 141, in receive
+    raise ClosedResourceError from None
+anyio.ClosedResourceError
+Created new transport with session ID: 8a3d3cced97f4bd580a9191d42dfd8cf
+Created new transport with session ID: a381c5c6974846bbafa05c34af2633ae
+Processing request of type ListToolsRequest
+Processing request of type CallToolRequest
+HTTP Request: GET https://www.itl.nist.gov/div898/handbook/eda/section3/eda35c.htm "HTTP/1.1 200 OK"
+Terminating session: a381c5c6974846bbafa05c34af2633ae
+Error in standalone SSE writer
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\mcp\server\streamable_http.py", line 720, in standalone_sse_writer
+    async for event_message in standalone_stream_reader:
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\abc\_streams.py", line 37, in __anext__
+    return await self.receive()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\streams\memory.py", line 141, in receive
+    raise ClosedResourceError from None
+anyio.ClosedResourceError
+Created new transport with session ID: fdd5c99466be4d74bd744f148e1b8f0f
+Created new transport with session ID: e2a1d2d9699c4929aac916a25c8e26a7
+Processing request of type ListToolsRequest
+Terminating session: e2a1d2d9699c4929aac916a25c8e26a7
+Error in standalone SSE writer
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\mcp\server\streamable_http.py", line 720, in standalone_sse_writer
+    async for event_message in standalone_stream_reader:
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\abc\_streams.py", line 37, in __anext__
+    return await self.receive()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\streams\memory.py", line 141, in receive
+    raise ClosedResourceError from None
+anyio.ClosedResourceError
+Created new transport with session ID: 04bd584cf5a04dad9bd1ea38f16f73fa
+Created new transport with session ID: f3e47f2173074872aaf3e4e4f7da4a47
+Processing request of type ListToolsRequest
+Processing request of type CallToolRequest
+HTTP Request: GET https://www.itl.nist.gov/div898/handbook/eda/section3/eda35c.htm "HTTP/1.1 200 OK"
+Terminating session: f3e47f2173074872aaf3e4e4f7da4a47
+Error in standalone SSE writer
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\mcp\server\streamable_http.py", line 720, in standalone_sse_writer
+    async for event_message in standalone_stream_reader:
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\abc\_streams.py", line 37, in __anext__
+    return await self.receive()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\streams\memory.py", line 141, in receive
+    raise ClosedResourceError from None
+anyio.ClosedResourceError
+Created new transport with session ID: a09f2f3c4e6e4fe68cee664dcdc816ae
+Created new transport with session ID: e1466ecb03fd4e7e95e1c41110c7d562
+Processing request of type ListToolsRequest
+Terminating session: e1466ecb03fd4e7e95e1c41110c7d562
+Error in standalone SSE writer
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\mcp\server\streamable_http.py", line 720, in standalone_sse_writer
+    async for event_message in standalone_stream_reader:
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\abc\_streams.py", line 37, in __anext__
+    return await self.receive()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\streams\memory.py", line 141, in receive
+    raise ClosedResourceError from None
+anyio.ClosedResourceError
+Created new transport with session ID: 440b7ec710ec448da653dca9881512d8
+Created new transport with session ID: e9f45ea71f9547a29e965124c439c372
+Processing request of type ListToolsRequest
+Processing request of type CallToolRequest
+HTTP Request: GET https://www.itl.nist.gov/div898/handbook/eda/section3/eda35c.htm "HTTP/1.1 200 OK"
+Terminating session: e9f45ea71f9547a29e965124c439c372
+Error in standalone SSE writer
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\mcp\server\streamable_http.py", line 720, in standalone_sse_writer
+    async for event_message in standalone_stream_reader:
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\abc\_streams.py", line 37, in __anext__
+    return await self.receive()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Documents\1.Workspace\Projects\data_incubator_group5\.venv-mcp\Lib\site-packages\anyio\streams\memory.py", line 141, in receive
+    raise ClosedResourceError from None
+anyio.ClosedResourceError

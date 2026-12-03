@@ -1,0 +1,17 @@
+{
+  "container_stop_start_health": true,
+  "health": {
+    "status": true
+  },
+  "startup_seconds": 35.201,
+  "volume_deleted": false,
+  "authenticated_after_restart": true,
+  "collection_names": [
+    "Exam Coach - Original L5 + L10"
+  ],
+  "preset_ids": [
+    "exam-coach-rag",
+    "exam-coach-quiz"
+  ],
+  "mcp_connection_count": 1
+}

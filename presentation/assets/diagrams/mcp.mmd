@@ -1,0 +1,15 @@
+sequenceDiagram
+  participant U as Presenter
+  participant L as Ollama local model
+  participant C as Official MCP SDK client
+  participant S as Read-only MCP server
+  participant N as Fixed NIST HTTPS page
+  C->>S: initialize and tools/list
+  U->>L: External-information question + discovered tool schema
+  L->>C: Native tool request
+  C->>S: tools/call fetch_nist_autocorrelation
+  S->>N: GET allowlisted page
+  N-->>S: Live educational HTML
+  S-->>C: Source URL + untrusted page text
+  C->>L: Tool response
+  L-->>U: Answer (citation compliance checked separately)

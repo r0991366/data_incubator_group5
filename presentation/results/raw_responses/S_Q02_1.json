@@ -1,0 +1,65 @@
+{
+  "configuration": "S",
+  "id": 2,
+  "question": "If r=0.94, how much of the variance in y does x explain, per the deck?",
+  "expected": "88.4%",
+  "expected_source": "L5 p.6",
+  "run": 1,
+  "model": "qwen2.5:3b",
+  "temperature": 0.1,
+  "num_ctx": 4096,
+  "num_predict": 384,
+  "seed": 42,
+  "retriever": "bm25",
+  "top_k": 4,
+  "retrieved": [
+    {
+      "source": "L5 p.6",
+      "text": "Variance Reduction and “R^2”\nIf there is a good linear fit f(x), then the\nresiduals y-f(x) will have lower variance than y.\n\n Generally speaking,\n 1-r^2 = V(r)/ V(y)\n Here r =0.94,\n explaining 88.4% of\n V(y)."
+    },
+    {
+      "source": "L5 p.5",
+      "text": "Interpreting Correlations: r2\nThe square of the sample correlation coefficient\nr2 estimates the fraction of the variance in Y\nexplained by X in a simple linear regression.\nThus the predictive value of a correlation\ndecreases quadratically with r.\nThe correlation between height and weight\nis approximately 0.8, meaning it explains\nabout ⅔ of the variance."
+    },
+    {
+      "source": "L5 p.13",
+      "text": "https://tylervigen.com/spurious/correlation/5920_per-capita-\n consumption-of-margarine_correlates-with_the-divorce-rate-in-maine\n\nCorrelation vs. Causation\nCorrelation does not mean causation.\nThe number of police active in a precinct\ncorrelated strongly with the local crime rate, but\nthe police do not cause the crime."
+    },
+    {
+      "source": "L5 p.3 (supplement)",
+      "text": "=== L5 Correlation, slide 3: Pearson correlation coefficient ===\nr = sum_{i=1..n} (X_i - mean(X)) (Y_i - mean(Y))\n    / ( sqrt(sum (X_i - mean(X))^2) * sqrt(sum (Y_i - mean(Y))^2) )\nThe numerator is the covariance (sign, not scale)."
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an exam coach. Answer ONLY from the course material in the CONTEXT below.\nIf the answer is not in the context, reply exactly: \"I can't find this in your material.\" and do not guess.\nDo not use outside knowledge, do not write code, do not call tools.\nKeep the answer short and always cite the source as [deck, page], for example [L5 p.4]."
+    },
+    {
+      "role": "user",
+      "content": "We are studying Steven Skiena's Data Science lecture slides (L5 Correlation, L10 Statistical Significance).\n\nCONTEXT:\n[L5 p.6]\nVariance Reduction and “R^2”\nIf there is a good linear fit f(x), then the\nresiduals y-f(x) will have lower variance than y.\n\n Generally speaking,\n 1-r^2 = V(r)/ V(y)\n Here r =0.94,\n explaining 88.4% of\n V(y).\n\n[L5 p.5]\nInterpreting Correlations: r2\nThe square of the sample correlation coefficient\nr2 estimates the fraction of the variance in Y\nexplained by X in a simple linear regression.\nThus the predictive value of a correlation\ndecreases quadratically with r.\nThe correlation between height and weight\nis approximately 0.8, meaning it explains\nabout ⅔ of the variance.\n\n[L5 p.13]\nhttps://tylervigen.com/spurious/correlation/5920_per-capita-\n consumption-of-margarine_correlates-with_the-divorce-rate-in-maine\n\nCorrelation vs. Causation\nCorrelation does not mean causation.\nThe number of police active in a precinct\ncorrelated strongly with the local crime rate, but\nthe police do not cause the crime.\n\n[L5 p.3 (supplement)]\n=== L5 Correlation, slide 3: Pearson correlation coefficient ===\nr = sum_{i=1..n} (X_i - mean(X)) (Y_i - mean(Y))\n    / ( sqrt(sum (X_i - mean(X))^2) * sqrt(sum (Y_i - mean(Y))^2) )\nThe numerator is the covariance (sign, not scale).\n\nQUESTION: If r=0.94, how much of the variance in y does x explain, per the deck?"
+    }
+  ],
+  "timestamp_utc": "2026-12-02T23:55:58Z",
+  "review_status": "requires_review",
+  "answer": "[L5 p.6]",
+  "seconds": 2.314,
+  "ollama_response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-12-02T23:56:00.4372712Z",
+    "message": {
+      "role": "assistant",
+      "content": "[L5 p.6]"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 258592800,
+    "load_duration": 10640500,
+    "prompt_eval_count": 485,
+    "prompt_eval_cached_count": 373,
+    "prompt_eval_duration": 133151000,
+    "eval_count": 7,
+    "eval_duration": 98917000
+  },
+  "auto_check": "wrong / hallucination?"
+}

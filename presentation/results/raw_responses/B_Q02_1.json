@@ -1,0 +1,65 @@
+{
+  "configuration": "B",
+  "id": 2,
+  "question": "If r=0.94, how much of the variance in y does x explain, per the deck?",
+  "expected": "88.4%",
+  "expected_source": "L5 p.6",
+  "run": 1,
+  "model": "qwen2.5:3b",
+  "temperature": 0.1,
+  "num_ctx": 4096,
+  "num_predict": 384,
+  "seed": 42,
+  "retriever": "bm25",
+  "top_k": 4,
+  "retrieved": [
+    {
+      "source": "L5 p.6",
+      "text": "Variance Reduction and “R^2”\nIf there is a good linear fit f(x), then the\nresiduals y-f(x) will have lower variance than y.\n\n Generally speaking,\n 1-r^2 = V(r)/ V(y)\n Here r =0.94,\n explaining 88.4% of\n V(y)."
+    },
+    {
+      "source": "L5 p.5",
+      "text": "Interpreting Correlations: r2\nThe square of the sample correlation coefficient\nr2 estimates the fraction of the variance in Y\nexplained by X in a simple linear regression.\nThus the predictive value of a correlation\ndecreases quadratically with r.\nThe correlation between height and weight\nis approximately 0.8, meaning it explains\nabout ⅔ of the variance."
+    },
+    {
+      "source": "L5 p.13",
+      "text": "https://tylervigen.com/spurious/correlation/5920_per-capita-\n consumption-of-margarine_correlates-with_the-divorce-rate-in-maine\n\nCorrelation vs. Causation\nCorrelation does not mean causation.\nThe number of police active in a precinct\ncorrelated strongly with the local crime rate, but\nthe police do not cause the crime."
+    },
+    {
+      "source": "L5 p.12",
+      "text": "Computing Spearman Correlation\nLet rank(x_i) be the rank position of x_i in\nsorted order, from 1 to n. Then:\n\n\n\nwhere d_i = rank(x_i) - rank(y_i).\nIt is the Pearson correlation of the X and Y\nvalue ranks, so it ranges from -1 to 1."
+    }
+  ],
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an exam coach. Answer ONLY from the course material in the CONTEXT below.\nIf the answer is not in the context, reply exactly: \"I can't find this in your material.\" and do not guess.\nDo not use outside knowledge, do not write code, do not call tools.\nKeep the answer short and always cite the source as [deck, page], for example [L5 p.4]."
+    },
+    {
+      "role": "user",
+      "content": "We are studying Steven Skiena's Data Science lecture slides (L5 Correlation, L10 Statistical Significance).\n\nCONTEXT:\n[L5 p.6]\nVariance Reduction and “R^2”\nIf there is a good linear fit f(x), then the\nresiduals y-f(x) will have lower variance than y.\n\n Generally speaking,\n 1-r^2 = V(r)/ V(y)\n Here r =0.94,\n explaining 88.4% of\n V(y).\n\n[L5 p.5]\nInterpreting Correlations: r2\nThe square of the sample correlation coefficient\nr2 estimates the fraction of the variance in Y\nexplained by X in a simple linear regression.\nThus the predictive value of a correlation\ndecreases quadratically with r.\nThe correlation between height and weight\nis approximately 0.8, meaning it explains\nabout ⅔ of the variance.\n\n[L5 p.13]\nhttps://tylervigen.com/spurious/correlation/5920_per-capita-\n consumption-of-margarine_correlates-with_the-divorce-rate-in-maine\n\nCorrelation vs. Causation\nCorrelation does not mean causation.\nThe number of police active in a precinct\ncorrelated strongly with the local crime rate, but\nthe police do not cause the crime.\n\n[L5 p.12]\nComputing Spearman Correlation\nLet rank(x_i) be the rank position of x_i in\nsorted order, from 1 to n. Then:\n\n\n\nwhere d_i = rank(x_i) - rank(y_i).\nIt is the Pearson correlation of the X and Y\nvalue ranks, so it ranges from -1 to 1.\n\nQUESTION: If r=0.94, how much of the variance in y does x explain, per the deck?"
+    }
+  ],
+  "timestamp_utc": "2026-12-02T23:54:19Z",
+  "review_status": "requires_review",
+  "answer": "[deck, p.6]",
+  "seconds": 2.247,
+  "ollama_response": {
+    "model": "qwen2.5:3b",
+    "created_at": "2026-12-02T23:54:22.0073439Z",
+    "message": {
+      "role": "assistant",
+      "content": "[deck, p.6]"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 214430200,
+    "load_duration": 12075900,
+    "prompt_eval_count": 475,
+    "prompt_eval_cached_count": 122,
+    "prompt_eval_duration": 105067000,
+    "eval_count": 8,
+    "eval_duration": 83555000
+  },
+  "auto_check": "wrong / hallucination?"
+}
